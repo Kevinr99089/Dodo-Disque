@@ -94,6 +94,7 @@ val keystorePassword = if (releaseKeystore != null) providers.environmentVariabl
 
 val debugKeystore by tasks.registering(Exec::class) {
     onlyIf { releaseKeystore == null && !keystore.exists() }
+    doFirst { keystore.parentFile.mkdirs() }
     commandLine(
         File(System.getProperty("java.home"), "bin/keytool").path, "-genkeypair", "-keystore", keystore.path,
         "-storetype", "PKCS12", "-alias", "debug", "-keyalg", "RSA", "-keysize", "2048", "-validity", "10000",
