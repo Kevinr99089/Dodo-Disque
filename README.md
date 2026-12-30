@@ -6,19 +6,22 @@
 
 **Put your USB hard drive to sleep before you unplug it from your Android phone.**
 
-[🇬🇧 · 🇫🇷 · 🇨🇳 · 🇪🇸 · 🇧🇷 · 🇩🇪 · 🇷🇺 · 🇯🇵](#-other-languages)
-
 ⬇️ **[Download the latest version](https://github.com/Kevinr99089/Dodo-Disk/releases/latest)**
 
 </div>
 
 ---
 
+## 🌍 Choose your language
+
+<details>
+<summary><b>🇬🇧 English</b></summary>
+
 Dodo Disque makes the disk empty its cache and stop its motor, then keeps it off until you unplug it. No icon, no root, no ads, no internet access: everything happens in one notification, in 46 languages.
 
 <img src="docs/notification-en.png" alt="Illustration of the notifications" width="420">
 
-## How to use it
+### How to use it
 
 1. [Download the APK](https://github.com/Kevinr99089/Dodo-Disk/releases/latest) and install it. No icon appears: this is normal.
 2. Plug in the disk, accept opening Dodo Disque (tick **Always**) and allow notifications.
@@ -26,14 +29,14 @@ Dodo Disque makes the disk empty its cache and stop its motor, then keeps it off
 4. If the disk is still mounted, tap **Unmount** in Android's own USB notification.
 5. Wait for **It is asleep** and for the vibrations to stop, then unplug it.
 
-## Good to know
+### Good to know
 
 - You need Android 8.0 or later and a device that supports USB OTG.
 - A USB stick has no motor and may refuse to stop: its cache is still emptied.
 - If your phone has an SD card, Dodo Disque also waits for it to be unmounted.
 - This is a beta: please report problems in the [Issues](https://github.com/Kevinr99089/Dodo-Disk/issues).
 
-## 🌍 Other languages
+</details>
 
 <details>
 <summary><b>🇫🇷 Français</b></summary>
