@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">接続中のディスク</string>
+    <string name="plugged_title">%1$s を接続しました</string>
+    <string name="plugged_text">取り外す前に、ここから取り出してください。</string>
+    <string name="eject">ディスクを取り出す</string>
+    <string name="waiting_title">マウント解除を待っています</string>
+    <string name="waiting_text">Android の USB 通知で「マウント解除」をタップしてください。その後、ディスクは自動的に停止します。</string>
+    <string name="open_app">%1$sを開く</string>
+    <string name="open_storage">ストレージを開く</string>
+    <string name="cancel">キャンセル</string>
+    <string name="flushing_title">キャッシュを書き出しています…</string>
+    <string name="stopping_title">モーターを停止しています…</string>
+    <string name="working_text">まだ何も取り外さないでください。</string>
+    <string name="stopped_title">ディスクはお休み中です</string>
+    <string name="stopped_text">振動が止まったら取り外せます。それまで Dodo Disque が停止状態を保ちます。</string>
+    <string name="flushed_title">キャッシュは空、モーターは頑固</string>
+    <string name="flushed_text">すべて書き込まれましたが、ディスクが停止命令を拒否しています。USB メモリでは正常です。取り外せます。</string>
+    <string name="no_media_title">リーダーは空です</string>
+    <string name="no_media_text">デバイスは応答していますが、ディスクもカードも入っていません。</string>
+    <string name="failed_title">うまくいきませんでした</string>
+    <string name="failed_text">ディスクから想定どおりの応答がありません。もう一度試すか、取り外してから接続し直してください。\n\n詳細: %1$s</string>
+    <string name="flush_failed_text">ディスクがキャッシュを書き出せなかったため、モーターは動いたままです。取り外す前にもう一度お試しください。\n\n詳細: %1$s</string>
+    <string name="retry">再試行</string>
+    <string name="notifications_needed">Dodo Disque は通知からのみ操作できます。通知を許可してください。</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">כונן מחובר</string>
+    <string name="plugged_title">%1$s מחובר</string>
+    <string name="plugged_text">יש להוציא אותו כאן לפני הניתוק.</string>
+    <string name="eject">הוצאת הכונן</string>
+    <string name="waiting_title">בהמתנה לביטול הטעינה</string>
+    <string name="waiting_text">יש להקיש על הלחצן לביטול הטעינה בהתראת ה-USB של Android. לאחר מכן הכונן ייכבה מעצמו.</string>
+    <string name="open_app">פתיחת %1$s</string>
+    <string name="open_storage">פתיחת האחסון</string>
+    <string name="cancel">ביטול</string>
+    <string name="flushing_title">המטמון מתרוקן…</string>
+    <string name="stopping_title">המנוע נעצר…</string>
+    <string name="working_text">אין לנתק דבר בינתיים.</string>
+    <string name="stopped_title">הכונן ישן</string>
+    <string name="stopped_text">אפשר לנתק את הכונן כשהוא מפסיק לרטוט. עד אז, Dodo Disque שומר אותו כבוי.</string>
+    <string name="flushed_title">המטמון ריק, המנוע עקשן</string>
+    <string name="flushed_text">הכול נכתב, אבל הכונן מסרב לפקודת העצירה. זה תקין בהתקן USB נייד. אפשר לנתק אותו.</string>
+    <string name="no_media_title">קורא ריק</string>
+    <string name="no_media_text">המכשיר מגיב, אבל אין בו כונן או כרטיס.</string>
+    <string name="failed_title">זה לא הצליח</string>
+    <string name="failed_text">הכונן לא הגיב כצפוי. יש לנסות שוב, או לנתק אותו ולחבר מחדש.\n\nפרטים: %1$s</string>
+    <string name="flush_failed_text">הכונן לא הצליח לרוקן את המטמון, ולכן המנוע עדיין פועל. יש לנסות שוב לפני הניתוק.\n\nפרטים: %1$s</string>
+    <string name="retry">ניסיון נוסף</string>
+    <string name="notifications_needed">Dodo Disque פועל רק דרך ההתראה שלו: יש לאשר אותה.</string>
+</resources>

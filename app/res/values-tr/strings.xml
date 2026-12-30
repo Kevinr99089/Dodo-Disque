@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Bağlı disk</string>
+    <string name="plugged_title">%1$s bağlandı</string>
+    <string name="plugged_text">Çıkarmadan önce buradan ayırın.</string>
+    <string name="eject">Diski çıkar</string>
+    <string name="waiting_title">Sistemden ayrılması bekleniyor</string>
+    <string name="waiting_text">Android’in USB bildirimindeki ayırma düğmesine dokunun. Disk ardından kendiliğinden kapanacak.</string>
+    <string name="open_app">Aç: %1$s</string>
+    <string name="open_storage">Depolamayı aç</string>
+    <string name="cancel">İptal</string>
+    <string name="flushing_title">Önbellek boşaltılıyor…</string>
+    <string name="stopping_title">Motor durduruluyor…</string>
+    <string name="working_text">Henüz hiçbir şeyi çıkarmayın.</string>
+    <string name="stopped_title">Disk uyuyor</string>
+    <string name="stopped_text">Disk titremeyi bıraktığında çıkarılabilir. O zamana kadar Dodo Disque onu kapalı tutar.</string>
+    <string name="flushed_title">Önbellek boş, motor inatçı</string>
+    <string name="flushed_text">Her şey yazıldı ancak disk durdurma komutunu reddediyor. USB bellek için bu normaldir. Çıkarılabilir.</string>
+    <string name="no_media_title">Boş okuyucu</string>
+    <string name="no_media_text">Cihaz yanıt veriyor ancak içinde disk veya kart yok.</string>
+    <string name="failed_title">Olmadı</string>
+    <string name="failed_text">Disk beklendiği gibi yanıt vermedi. Yeniden deneyin veya çıkarıp tekrar takın.\n\nAyrıntı: %1$s</string>
+    <string name="flush_failed_text">Disk önbelleğini boşaltamadı, bu yüzden motor çalışmaya devam ediyor. Çıkarmadan önce yeniden deneyin.\n\nAyrıntı: %1$s</string>
+    <string name="retry">Yeniden dene</string>
+    <string name="notifications_needed">Dodo Disque yalnızca bildirimi üzerinden çalışır: bildirime izin verilmelidir.</string>
+</resources>

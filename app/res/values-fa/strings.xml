@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">دیسک متصل</string>
+    <string name="plugged_title">%1$s متصل شد</string>
+    <string name="plugged_text">پیش از جدا کردن، آن را از اینجا خارج کنید.</string>
+    <string name="eject">خارج کردن دیسک</string>
+    <string name="waiting_title">در انتظار جداسازی از سیستم</string>
+    <string name="waiting_text">در اعلان USB اندروید، دکمهٔ جداسازی را لمس کنید. سپس دیسک خودبه‌خود خاموش می‌شود.</string>
+    <string name="open_app">باز کردن %1$s</string>
+    <string name="open_storage">باز کردن حافظه</string>
+    <string name="cancel">لغو</string>
+    <string name="flushing_title">در حال تخلیهٔ حافظهٔ نهان…</string>
+    <string name="stopping_title">در حال توقف موتور…</string>
+    <string name="working_text">هنوز چیزی را جدا نکنید.</string>
+    <string name="stopped_title">دیسک خوابیده است</string>
+    <string name="stopped_text">وقتی دیسک دیگر نلرزد، می‌توان آن را جدا کرد. تا آن زمان Dodo Disque آن را خاموش نگه می‌دارد.</string>
+    <string name="flushed_title">حافظهٔ نهان خالی، موتور لجباز</string>
+    <string name="flushed_text">همه‌چیز نوشته شده، اما دیسک فرمان توقف را نمی‌پذیرد. این برای فلش USB عادی است. می‌توان آن را جدا کرد.</string>
+    <string name="no_media_title">کارت‌خوان خالی</string>
+    <string name="no_media_text">دستگاه پاسخ می‌دهد، اما دیسک یا کارتی در آن نیست.</string>
+    <string name="failed_title">انجام نشد</string>
+    <string name="failed_text">دیسک آن‌طور که انتظار می‌رفت پاسخ نداد. دوباره امتحان کنید، یا آن را جدا و دوباره وصل کنید.\n\nجزئیات: %1$s</string>
+    <string name="flush_failed_text">دیسک نتوانست حافظهٔ نهان خود را تخلیه کند، بنابراین موتور هنوز روشن است. پیش از جدا کردن دوباره امتحان کنید.\n\nجزئیات: %1$s</string>
+    <string name="retry">تلاش دوباره</string>
+    <string name="notifications_needed">Dodo Disque فقط از طریق اعلان خود کار می‌کند: باید به آن اجازه دهید.</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Disque branché</string>
+    <string name="plugged_title">%1$s branché</string>
+    <string name="plugged_text">À éjecter ici avant de le débrancher.</string>
+    <string name="eject">Éjecter le disque</string>
+    <string name="waiting_title">En attente du démontage</string>
+    <string name="waiting_text">Appuyer sur Démonter dans la notification USB d’Android. Le disque s’éteindra ensuite tout seul.</string>
+    <string name="open_app">Ouvrir %1$s</string>
+    <string name="open_storage">Ouvrir le stockage</string>
+    <string name="cancel">Annuler</string>
+    <string name="flushing_title">Vidage du cache…</string>
+    <string name="stopping_title">Arrêt du moteur…</string>
+    <string name="working_text">Ne rien débrancher pour l’instant.</string>
+    <string name="stopped_title">Il dort</string>
+    <string name="stopped_text">Le disque peut être débranché dès qu’il ne vibre plus. D’ici là, Dodo Disque le garde éteint.</string>
+    <string name="flushed_title">Cache vidé, moteur têtu</string>
+    <string name="flushed_text">Tout est écrit, mais le disque refuse l’ordre d’arrêt. C’est normal pour une clé USB. Il peut être débranché.</string>
+    <string name="no_media_title">Lecteur vide</string>
+    <string name="no_media_text">L’appareil répond, mais il n’y a ni disque ni carte dedans.</string>
+    <string name="failed_title">Raté</string>
+    <string name="failed_text">Le disque n’a pas répondu comme prévu. Réessayer, ou le débrancher puis le rebrancher.\n\nDétail : %1$s</string>
+    <string name="flush_failed_text">Le disque n’a pas réussi à vider son cache, le moteur n’a donc pas été arrêté. Réessayer avant de débrancher.\n\nDétail : %1$s</string>
+    <string name="retry">Réessayer</string>
+    <string name="notifications_needed">Dodo Disque ne passe que par sa notification : il faut l’autoriser.</string>
+</resources>

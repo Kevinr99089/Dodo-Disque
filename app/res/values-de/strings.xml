@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Verbundenes Laufwerk</string>
+    <string name="plugged_title">%1$s verbunden</string>
+    <string name="plugged_text">Vor dem Abziehen hier auswerfen.</string>
+    <string name="eject">Laufwerk auswerfen</string>
+    <string name="waiting_title">Warten auf das Trennen</string>
+    <string name="waiting_text">In der USB-Benachrichtigung von Android auf „Trennen“ tippen. Das Laufwerk schaltet sich danach von selbst ab.</string>
+    <string name="open_app">%1$s öffnen</string>
+    <string name="open_storage">Speicher öffnen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="flushing_title">Cache wird geleert…</string>
+    <string name="stopping_title">Motor wird angehalten…</string>
+    <string name="working_text">Noch nichts abziehen.</string>
+    <string name="stopped_title">Es schläft</string>
+    <string name="stopped_text">Das Laufwerk kann abgezogen werden, sobald es nicht mehr vibriert. Bis dahin hält Dodo Disque es ausgeschaltet.</string>
+    <string name="flushed_title">Cache leer, Motor stur</string>
+    <string name="flushed_text">Alles ist geschrieben, aber das Laufwerk verweigert den Stoppbefehl. Bei einem USB-Stick ist das normal. Es kann abgezogen werden.</string>
+    <string name="no_media_title">Leeres Lesegerät</string>
+    <string name="no_media_text">Das Gerät antwortet, enthält aber weder Laufwerk noch Karte.</string>
+    <string name="failed_title">Fehlgeschlagen</string>
+    <string name="failed_text">Das Laufwerk hat nicht wie erwartet geantwortet. Erneut versuchen oder abziehen und wieder anschließen.\n\nDetail: %1$s</string>
+    <string name="flush_failed_text">Das Laufwerk konnte seinen Cache nicht leeren, deshalb läuft der Motor weiter. Vor dem Abziehen erneut versuchen.\n\nDetail: %1$s</string>
+    <string name="retry">Erneut versuchen</string>
+    <string name="notifications_needed">Dodo Disque funktioniert nur über seine Benachrichtigung: Sie muss erlaubt sein.</string>
+</resources>

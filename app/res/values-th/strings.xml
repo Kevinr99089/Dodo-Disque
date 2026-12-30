@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">ดิสก์ที่เชื่อมต่อ</string>
+    <string name="plugged_title">เชื่อมต่อ %1$s แล้ว</string>
+    <string name="plugged_text">นำออกจากที่นี่ก่อนถอดสาย</string>
+    <string name="eject">นำดิสก์ออก</string>
+    <string name="waiting_title">กำลังรอยกเลิกการเชื่อมต่อ</string>
+    <string name="waiting_text">แตะปุ่มยกเลิกการเชื่อมต่อในการแจ้งเตือน USB ของ Android จากนั้นดิสก์จะปิดเอง</string>
+    <string name="open_app">เปิด %1$s</string>
+    <string name="open_storage">เปิดพื้นที่จัดเก็บ</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="flushing_title">กำลังล้างแคช…</string>
+    <string name="stopping_title">กำลังหยุดมอเตอร์…</string>
+    <string name="working_text">อย่าเพิ่งถอดอะไรออก</string>
+    <string name="stopped_title">ดิสก์หลับอยู่</string>
+    <string name="stopped_text">ถอดดิสก์ได้เมื่อหยุดสั่นแล้ว ระหว่างนี้ Dodo Disque จะปิดดิสก์ไว้</string>
+    <string name="flushed_title">แคชว่างแล้ว แต่มอเตอร์ดื้อ</string>
+    <string name="flushed_text">เขียนข้อมูลครบแล้ว แต่ดิสก์ไม่ยอมรับคำสั่งหยุด ซึ่งเป็นเรื่องปกติของแฟลชไดรฟ์ USB ถอดออกได้</string>
+    <string name="no_media_title">เครื่องอ่านว่างเปล่า</string>
+    <string name="no_media_text">อุปกรณ์ตอบสนอง แต่ไม่มีดิสก์หรือการ์ดอยู่ข้างใน</string>
+    <string name="failed_title">ไม่สำเร็จ</string>
+    <string name="failed_text">ดิสก์ไม่ตอบสนองตามที่คาดไว้ ลองอีกครั้ง หรือถอดออกแล้วเสียบใหม่\n\nรายละเอียด: %1$s</string>
+    <string name="flush_failed_text">ดิสก์ล้างแคชไม่สำเร็จ มอเตอร์จึงยังทำงานอยู่ ลองอีกครั้งก่อนถอดออก\n\nรายละเอียด: %1$s</string>
+    <string name="retry">ลองอีกครั้ง</string>
+    <string name="notifications_needed">Dodo Disque ทำงานผ่านการแจ้งเตือนเท่านั้น จึงต้องอนุญาตการแจ้งเตือน</string>
+</resources>

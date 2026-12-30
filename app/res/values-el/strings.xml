@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Συνδεδεμένος δίσκος</string>
+    <string name="plugged_title">Συνδέθηκε: %1$s</string>
+    <string name="plugged_text">Εξαγάγετέ τον εδώ πριν τον αποσυνδέσετε.</string>
+    <string name="eject">Εξαγωγή δίσκου</string>
+    <string name="waiting_title">Αναμονή για αποπροσάρτηση</string>
+    <string name="waiting_text">Πατήστε Αποπροσάρτηση στην ειδοποίηση USB του Android. Έπειτα ο δίσκος θα σβήσει μόνος του.</string>
+    <string name="open_app">Άνοιγμα: %1$s</string>
+    <string name="open_storage">Άνοιγμα αποθηκευτικού χώρου</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="flushing_title">Εκκένωση της κρυφής μνήμης…</string>
+    <string name="stopping_title">Διακοπή του μοτέρ…</string>
+    <string name="working_text">Μην αποσυνδέσετε τίποτα ακόμη.</string>
+    <string name="stopped_title">Κοιμάται</string>
+    <string name="stopped_text">Ο δίσκος μπορεί να αποσυνδεθεί μόλις σταματήσει να δονείται. Μέχρι τότε, το Dodo Disque τον κρατά σβηστό.</string>
+    <string name="flushed_title">Άδεια μνήμη, πεισματάρικο μοτέρ</string>
+    <string name="flushed_text">Όλα έχουν εγγραφεί, αλλά ο δίσκος αρνείται την εντολή διακοπής. Είναι φυσιολογικό για ένα USB stick. Μπορεί να αποσυνδεθεί.</string>
+    <string name="no_media_title">Άδεια συσκευή ανάγνωσης</string>
+    <string name="no_media_text">Η συσκευή αποκρίνεται, αλλά δεν περιέχει δίσκο ή κάρτα.</string>
+    <string name="failed_title">Δεν πέτυχε</string>
+    <string name="failed_text">Ο δίσκος δεν αποκρίθηκε όπως αναμενόταν. Δοκιμάστε ξανά ή αποσυνδέστε τον και συνδέστε τον πάλι.\n\nΛεπτομέρεια: %1$s</string>
+    <string name="flush_failed_text">Ο δίσκος δεν μπόρεσε να αδειάσει την κρυφή μνήμη, οπότε το μοτέρ συνεχίζει να λειτουργεί. Δοκιμάστε ξανά πριν τον αποσυνδέσετε.\n\nΛεπτομέρεια: %1$s</string>
+    <string name="retry">Νέα προσπάθεια</string>
+    <string name="notifications_needed">Το Dodo Disque λειτουργεί μόνο μέσω της ειδοποίησής του: πρέπει να επιτραπεί.</string>
+</resources>

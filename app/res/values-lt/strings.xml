@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Prijungtas diskas</string>
+    <string name="plugged_title">Prijungta: %1$s</string>
+    <string name="plugged_text">Prieš atjungdami išstumkite jį čia.</string>
+    <string name="eject">Išstumti diską</string>
+    <string name="waiting_title">Laukiama atjungimo sistemoje</string>
+    <string name="waiting_text">Bakstelėkite atjungimo mygtuką „Android“ USB pranešime. Tada diskas išsijungs pats.</string>
+    <string name="open_app">Atidaryti %1$s</string>
+    <string name="open_storage">Atidaryti saugyklą</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="flushing_title">Ištuštinama podėlio atmintis…</string>
+    <string name="stopping_title">Stabdomas variklis…</string>
+    <string name="working_text">Dar nieko neatjunkite.</string>
+    <string name="stopped_title">Diskas miega</string>
+    <string name="stopped_text">Diską galima atjungti, kai jis nustos vibruoti. Iki tol „Dodo Disque“ laiko jį išjungtą.</string>
+    <string name="flushed_title">Podėlis tuščias, variklis užsispyręs</string>
+    <string name="flushed_text">Viskas įrašyta, bet diskas atmeta stabdymo komandą. USB atmintinei tai normalu. Jį galima atjungti.</string>
+    <string name="no_media_title">Tuščias skaitytuvas</string>
+    <string name="no_media_text">Įrenginys atsako, bet jame nėra nei disko, nei kortelės.</string>
+    <string name="failed_title">Nepavyko</string>
+    <string name="failed_text">Diskas atsakė ne taip, kaip tikėtasi. Bandykite dar kartą arba atjunkite jį ir vėl prijunkite.\n\nIšsamiau: %1$s</string>
+    <string name="flush_failed_text">Diskui nepavyko ištuštinti podėlio, todėl variklis tebeveikia. Prieš atjungdami bandykite dar kartą.\n\nIšsamiau: %1$s</string>
+    <string name="retry">Bandyti dar kartą</string>
+    <string name="notifications_needed">„Dodo Disque“ veikia tik per savo pranešimą: jį reikia leisti.</string>
+</resources>

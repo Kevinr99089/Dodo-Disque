@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">연결된 디스크</string>
+    <string name="plugged_title">%1$s 연결됨</string>
+    <string name="plugged_text">분리하기 전에 여기에서 꺼내세요.</string>
+    <string name="eject">디스크 꺼내기</string>
+    <string name="waiting_title">마운트 해제 대기 중</string>
+    <string name="waiting_text">Android의 USB 알림에서 마운트 해제를 누르세요. 그러면 디스크가 자동으로 꺼집니다.</string>
+    <string name="open_app">%1$s 열기</string>
+    <string name="open_storage">저장공간 열기</string>
+    <string name="cancel">취소</string>
+    <string name="flushing_title">캐시를 비우는 중…</string>
+    <string name="stopping_title">모터를 멈추는 중…</string>
+    <string name="working_text">아직 아무것도 분리하지 마세요.</string>
+    <string name="stopped_title">디스크가 자고 있어요</string>
+    <string name="stopped_text">진동이 멈추면 디스크를 분리할 수 있습니다. 그때까지 Dodo Disque가 디스크를 꺼진 상태로 유지합니다.</string>
+    <string name="flushed_title">캐시는 비었지만 모터는 고집불통</string>
+    <string name="flushed_text">모두 기록되었지만 디스크가 정지 명령을 거부합니다. USB 메모리에서는 정상입니다. 분리해도 됩니다.</string>
+    <string name="no_media_title">빈 리더기</string>
+    <string name="no_media_text">기기는 응답하지만 안에 디스크나 카드가 없습니다.</string>
+    <string name="failed_title">실패했습니다</string>
+    <string name="failed_text">디스크가 예상대로 응답하지 않았습니다. 다시 시도하거나 분리한 후 다시 연결하세요.\n\n세부정보: %1$s</string>
+    <string name="flush_failed_text">디스크가 캐시를 비우지 못해 모터가 계속 작동 중입니다. 분리하기 전에 다시 시도하세요.\n\n세부정보: %1$s</string>
+    <string name="retry">다시 시도</string>
+    <string name="notifications_needed">Dodo Disque는 알림으로만 작동하므로 알림을 허용해야 합니다.</string>
+</resources>

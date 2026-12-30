@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Disco ligado</string>
+    <string name="plugged_title">%1$s ligado</string>
+    <string name="plugged_text">Ejetar aqui antes de o desligar da porta USB.</string>
+    <string name="eject">Ejetar o disco</string>
+    <string name="waiting_title">A aguardar a desmontagem</string>
+    <string name="waiting_text">Tocar em Desmontar na notificação USB do Android. Depois, o disco desliga-se sozinho.</string>
+    <string name="open_app">Abrir %1$s</string>
+    <string name="open_storage">Abrir armazenamento</string>
+    <string name="cancel">Cancelar</string>
+    <string name="flushing_title">A esvaziar a cache…</string>
+    <string name="stopping_title">A parar o motor…</string>
+    <string name="working_text">Não retirar nada por enquanto.</string>
+    <string name="stopped_title">Está a dormir</string>
+    <string name="stopped_text">O disco pode ser retirado quando deixar de vibrar. Até lá, o Dodo Disque mantém-no desligado.</string>
+    <string name="flushed_title">Cache vazia, motor teimoso</string>
+    <string name="flushed_text">Está tudo escrito, mas o disco recusa a ordem de paragem. É normal numa pen USB. Pode ser retirado.</string>
+    <string name="no_media_title">Leitor vazio</string>
+    <string name="no_media_text">O dispositivo responde, mas não contém nenhum disco nem cartão.</string>
+    <string name="failed_title">Não funcionou</string>
+    <string name="failed_text">O disco não respondeu como esperado. Tentar novamente, ou retirá-lo e voltar a ligá-lo.\n\nDetalhe: %1$s</string>
+    <string name="flush_failed_text">O disco não conseguiu esvaziar a cache, por isso o motor continua ligado. Tentar novamente antes de o retirar.\n\nDetalhe: %1$s</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="notifications_needed">O Dodo Disque só funciona através da notificação: é preciso permiti-la.</string>
+</resources>

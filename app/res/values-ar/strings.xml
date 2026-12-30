@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">قرص متصل</string>
+    <string name="plugged_title">تم توصيل %1$s</string>
+    <string name="plugged_text">أخرِجه من هنا قبل فصله.</string>
+    <string name="eject">إخراج القرص</string>
+    <string name="waiting_title">في انتظار إلغاء التحميل</string>
+    <string name="waiting_text">اضغط على زر إلغاء التحميل في إشعار USB الخاص بنظام Android. بعدها سينطفئ القرص تلقائيًا.</string>
+    <string name="open_app">فتح %1$s</string>
+    <string name="open_storage">فتح التخزين</string>
+    <string name="cancel">إلغاء</string>
+    <string name="flushing_title">جارٍ تفريغ ذاكرة التخزين المؤقت…</string>
+    <string name="stopping_title">جارٍ إيقاف المحرك…</string>
+    <string name="working_text">لا تفصل أي شيء الآن.</string>
+    <string name="stopped_title">القرص نائم</string>
+    <string name="stopped_text">يمكن فصل القرص عندما يتوقف عن الاهتزاز. حتى ذلك الحين يُبقيه Dodo Disque مطفأً.</string>
+    <string name="flushed_title">الذاكرة فارغة والمحرك عنيد</string>
+    <string name="flushed_text">تمت كتابة كل شيء، لكن القرص يرفض أمر الإيقاف. هذا طبيعي في ذاكرة USB المحمولة. يمكن فصله.</string>
+    <string name="no_media_title">القارئ فارغ</string>
+    <string name="no_media_text">الجهاز يستجيب، لكن لا يوجد بداخله قرص أو بطاقة.</string>
+    <string name="failed_title">لم ينجح الأمر</string>
+    <string name="failed_text">لم يستجب القرص كما هو متوقع. أعد المحاولة، أو افصله ثم أعد توصيله.\n\nالتفاصيل: %1$s</string>
+    <string name="flush_failed_text">تعذّر على القرص تفريغ ذاكرته المؤقتة، لذلك لا يزال المحرك يعمل. أعد المحاولة قبل فصله.\n\nالتفاصيل: %1$s</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="notifications_needed">يعمل Dodo Disque من خلال إشعاره فقط: يجب السماح به.</string>
+</resources>

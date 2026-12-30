@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Priključen disk</string>
+    <string name="plugged_title">Priključeno: %1$s</string>
+    <string name="plugged_text">Pred odklopom ga izvrzite tukaj.</string>
+    <string name="eject">Izvrzi disk</string>
+    <string name="waiting_title">Čakanje na odstranitev iz sistema</string>
+    <string name="waiting_text">Dotaknite se možnosti Odstrani v obvestilu USB sistema Android. Disk se bo nato sam izklopil.</string>
+    <string name="open_app">Odpri %1$s</string>
+    <string name="open_storage">Odpri shrambo</string>
+    <string name="cancel">Prekliči</string>
+    <string name="flushing_title">Praznjenje predpomnilnika…</string>
+    <string name="stopping_title">Ustavljanje motorja…</string>
+    <string name="working_text">Ničesar še ne odklopite.</string>
+    <string name="stopped_title">Disk spi</string>
+    <string name="stopped_text">Disk lahko odklopite, ko preneha vibrirati. Do takrat ga Dodo Disque ohranja izklopljenega.</string>
+    <string name="flushed_title">Predpomnilnik prazen, motor trmast</string>
+    <string name="flushed_text">Vse je zapisano, vendar disk zavrača ukaz za ustavitev. Pri ključku USB je to običajno. Lahko ga odklopite.</string>
+    <string name="no_media_title">Prazen bralnik</string>
+    <string name="no_media_text">Naprava se odziva, vendar v njej ni diska ali kartice.</string>
+    <string name="failed_title">Ni uspelo</string>
+    <string name="failed_text">Disk se ni odzval po pričakovanjih. Poskusite znova ali pa ga odklopite in znova priključite.\n\nPodrobnosti: %1$s</string>
+    <string name="flush_failed_text">Disk ni mogel izprazniti predpomnilnika, zato motor še vedno deluje. Pred odklopom poskusite znova.\n\nPodrobnosti: %1$s</string>
+    <string name="retry">Poskusi znova</string>
+    <string name="notifications_needed">Dodo Disque deluje samo prek svojega obvestila: treba ga je dovoliti.</string>
+</resources>

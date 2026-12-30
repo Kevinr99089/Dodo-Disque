@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">已连接的磁盘</string>
+    <string name="plugged_title">已连接 %1$s</string>
+    <string name="plugged_text">拔出前请先在此处弹出。</string>
+    <string name="eject">弹出磁盘</string>
+    <string name="waiting_title">正在等待卸载</string>
+    <string name="waiting_text">请在 Android 的 USB 通知中点按“卸载”。随后磁盘会自动关闭。</string>
+    <string name="open_app">打开%1$s</string>
+    <string name="open_storage">打开存储设置</string>
+    <string name="cancel">取消</string>
+    <string name="flushing_title">正在清空缓存…</string>
+    <string name="stopping_title">正在停止电机…</string>
+    <string name="working_text">请先不要拔出任何设备。</string>
+    <string name="stopped_title">磁盘已休眠</string>
+    <string name="stopped_text">磁盘不再振动后即可拔出。在此之前，Dodo Disque 会让它保持关闭。</string>
+    <string name="flushed_title">缓存已清空，电机很固执</string>
+    <string name="flushed_text">数据已全部写入，但磁盘拒绝了停止命令。对 U 盘来说这很正常，可以拔出。</string>
+    <string name="no_media_title">读卡器为空</string>
+    <string name="no_media_text">设备有响应，但里面没有磁盘或存储卡。</string>
+    <string name="failed_title">未成功</string>
+    <string name="failed_text">磁盘的响应不符合预期。请重试，或拔出后重新连接。\n\n详情：%1$s</string>
+    <string name="flush_failed_text">磁盘未能清空缓存，因此电机仍在运转。请先重试，再拔出磁盘。\n\n详情：%1$s</string>
+    <string name="retry">重试</string>
+    <string name="notifications_needed">Dodo Disque 只能通过通知使用，请允许通知。</string>
+</resources>

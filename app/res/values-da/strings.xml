@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Tilsluttet disk</string>
+    <string name="plugged_title">%1$s tilsluttet</string>
+    <string name="plugged_text">Skub den ud her, før den frakobles.</string>
+    <string name="eject">Skub disken ud</string>
+    <string name="waiting_title">Venter på afmontering</string>
+    <string name="waiting_text">Tryk på Afmonter i Androids USB-notifikation. Disken slukker derefter af sig selv.</string>
+    <string name="open_app">Åbn %1$s</string>
+    <string name="open_storage">Åbn lager</string>
+    <string name="cancel">Annuller</string>
+    <string name="flushing_title">Tømmer cachen…</string>
+    <string name="stopping_title">Stopper motoren…</string>
+    <string name="working_text">Tag ikke noget ud endnu.</string>
+    <string name="stopped_title">Den sover</string>
+    <string name="stopped_text">Disken kan tages ud, når den ikke længere vibrerer. Indtil da holder Dodo Disque den slukket.</string>
+    <string name="flushed_title">Tom cache, stædig motor</string>
+    <string name="flushed_text">Alt er skrevet, men disken afviser stopkommandoen. Det er normalt for en USB-nøgle. Den kan tages ud.</string>
+    <string name="no_media_title">Tom læser</string>
+    <string name="no_media_text">Enheden svarer, men der er hverken disk eller kort i den.</string>
+    <string name="failed_title">Det virkede ikke</string>
+    <string name="failed_text">Disken svarede ikke som forventet. Prøv igen, eller tag den ud, og tilslut den igen.\n\nDetalje: %1$s</string>
+    <string name="flush_failed_text">Disken kunne ikke tømme sin cache, så motoren kører stadig. Prøv igen, før den tages ud.\n\nDetalje: %1$s</string>
+    <string name="retry">Prøv igen</string>
+    <string name="notifications_needed">Dodo Disque virker kun via sin notifikation: Den skal tillades.</string>
+</resources>

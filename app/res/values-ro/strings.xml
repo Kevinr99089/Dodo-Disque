@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Disc conectat</string>
+    <string name="plugged_title">%1$s conectat</string>
+    <string name="plugged_text">Ejectați-l aici înainte de deconectare.</string>
+    <string name="eject">Ejectează discul</string>
+    <string name="waiting_title">Se așteaptă demontarea</string>
+    <string name="waiting_text">Atingeți Demontare în notificarea USB din Android. Discul se va opri apoi singur.</string>
+    <string name="open_app">Deschide %1$s</string>
+    <string name="open_storage">Deschide stocarea</string>
+    <string name="cancel">Anulează</string>
+    <string name="flushing_title">Se golește memoria cache…</string>
+    <string name="stopping_title">Se oprește motorul…</string>
+    <string name="working_text">Nu deconectați nimic încă.</string>
+    <string name="stopped_title">Doarme</string>
+    <string name="stopped_text">Discul poate fi deconectat când nu mai vibrează. Până atunci, Dodo Disque îl ține oprit.</string>
+    <string name="flushed_title">Cache gol, motor încăpățânat</string>
+    <string name="flushed_text">Totul este scris, dar discul refuză comanda de oprire. Este normal pentru un stick USB. Poate fi deconectat.</string>
+    <string name="no_media_title">Cititor gol</string>
+    <string name="no_media_text">Dispozitivul răspunde, dar nu conține niciun disc sau card.</string>
+    <string name="failed_title">Nu a funcționat</string>
+    <string name="failed_text">Discul nu a răspuns cum era de așteptat. Încercați din nou sau deconectați-l și reconectați-l.\n\nDetaliu: %1$s</string>
+    <string name="flush_failed_text">Discul nu și-a putut goli memoria cache, așa că motorul a rămas pornit. Încercați din nou înainte de deconectare.\n\nDetaliu: %1$s</string>
+    <string name="retry">Încearcă din nou</string>
+    <string name="notifications_needed">Dodo Disque funcționează doar prin notificarea sa: aceasta trebuie permisă.</string>
+</resources>

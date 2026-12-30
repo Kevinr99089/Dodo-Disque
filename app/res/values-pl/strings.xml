@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Podłączony dysk</string>
+    <string name="plugged_title">Podłączono: %1$s</string>
+    <string name="plugged_text">Wysuń go tutaj przed odłączeniem.</string>
+    <string name="eject">Wysuń dysk</string>
+    <string name="waiting_title">Oczekiwanie na odmontowanie</string>
+    <string name="waiting_text">Naciśnij Odmontuj w powiadomieniu USB systemu Android. Dysk wyłączy się potem sam.</string>
+    <string name="open_app">Otwórz %1$s</string>
+    <string name="open_storage">Otwórz pamięć</string>
+    <string name="cancel">Anuluj</string>
+    <string name="flushing_title">Opróżnianie pamięci podręcznej…</string>
+    <string name="stopping_title">Zatrzymywanie silnika…</string>
+    <string name="working_text">Niczego jeszcze nie odłączaj.</string>
+    <string name="stopped_title">Dysk śpi</string>
+    <string name="stopped_text">Dysk można odłączyć, gdy przestanie wibrować. Do tego czasu Dodo Disque utrzymuje go wyłączonym.</string>
+    <string name="flushed_title">Pamięć pusta, silnik uparty</string>
+    <string name="flushed_text">Wszystko zapisano, ale dysk odrzuca polecenie zatrzymania. W przypadku pendrive’a to normalne. Można go odłączyć.</string>
+    <string name="no_media_title">Pusty czytnik</string>
+    <string name="no_media_text">Urządzenie odpowiada, ale nie ma w nim dysku ani karty.</string>
+    <string name="failed_title">Nie udało się</string>
+    <string name="failed_text">Dysk nie odpowiedział zgodnie z oczekiwaniami. Spróbuj ponownie albo odłącz go i podłącz jeszcze raz.\n\nSzczegóły: %1$s</string>
+    <string name="flush_failed_text">Dysk nie zdołał opróżnić pamięci podręcznej, więc silnik nadal pracuje. Spróbuj ponownie przed odłączeniem.\n\nSzczegóły: %1$s</string>
+    <string name="retry">Spróbuj ponownie</string>
+    <string name="notifications_needed">Dodo Disque działa tylko przez powiadomienie: trzeba na nie zezwolić.</string>
+</resources>

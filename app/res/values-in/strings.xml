@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Disk terhubung</string>
+    <string name="plugged_title">%1$s terhubung</string>
+    <string name="plugged_text">Keluarkan di sini sebelum dicabut.</string>
+    <string name="eject">Keluarkan disk</string>
+    <string name="waiting_title">Menunggu disk dilepas</string>
+    <string name="waiting_text">Ketuk tombol Lepaskan di notifikasi USB Android. Setelah itu, disk akan mati sendiri.</string>
+    <string name="open_app">Buka %1$s</string>
+    <string name="open_storage">Buka penyimpanan</string>
+    <string name="cancel">Batal</string>
+    <string name="flushing_title">Mengosongkan cache…</string>
+    <string name="stopping_title">Menghentikan motor…</string>
+    <string name="working_text">Jangan cabut apa pun dulu.</string>
+    <string name="stopped_title">Disk sedang tidur</string>
+    <string name="stopped_text">Disk dapat dicabut setelah tidak bergetar lagi. Sampai saat itu, Dodo Disque menjaganya tetap mati.</string>
+    <string name="flushed_title">Cache kosong, motor bandel</string>
+    <string name="flushed_text">Semua sudah ditulis, tetapi disk menolak perintah berhenti. Ini normal untuk flashdisk. Disk dapat dicabut.</string>
+    <string name="no_media_title">Pembaca kosong</string>
+    <string name="no_media_text">Perangkat merespons, tetapi tidak ada disk atau kartu di dalamnya.</string>
+    <string name="failed_title">Tidak berhasil</string>
+    <string name="failed_text">Disk tidak merespons seperti yang diharapkan. Coba lagi, atau cabut lalu sambungkan kembali.\n\nDetail: %1$s</string>
+    <string name="flush_failed_text">Disk tidak dapat mengosongkan cache, jadi motornya tetap menyala. Coba lagi sebelum mencabutnya.\n\nDetail: %1$s</string>
+    <string name="retry">Coba lagi</string>
+    <string name="notifications_needed">Dodo Disque hanya bekerja melalui notifikasinya: izinkan notifikasinya.</string>
+</resources>

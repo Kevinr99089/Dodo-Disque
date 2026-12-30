@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Свързан диск</string>
+    <string name="plugged_title">Свързано: %1$s</string>
+    <string name="plugged_text">Извадете го оттук, преди да го изключите.</string>
+    <string name="eject">Изваждане на диска</string>
+    <string name="waiting_title">Изчаква се демонтиране</string>
+    <string name="waiting_text">Докоснете Демонтиране в USB известието на Android. След това дискът ще се изключи сам.</string>
+    <string name="open_app">Отваряне на %1$s</string>
+    <string name="open_storage">Отваряне на хранилището</string>
+    <string name="cancel">Отказ</string>
+    <string name="flushing_title">Изпразване на кеша…</string>
+    <string name="stopping_title">Спиране на мотора…</string>
+    <string name="working_text">Все още не изключвайте нищо.</string>
+    <string name="stopped_title">Дискът спи</string>
+    <string name="stopped_text">Дискът може да се извади, когато спре да вибрира. Дотогава Dodo Disque го държи изключен.</string>
+    <string name="flushed_title">Празен кеш, упорит мотор</string>
+    <string name="flushed_text">Всичко е записано, но дискът отказва командата за спиране. Това е нормално за USB флашка. Може да се извади.</string>
+    <string name="no_media_title">Празен четец</string>
+    <string name="no_media_text">Устройството отговаря, но в него няма диск или карта.</string>
+    <string name="failed_title">Не се получи</string>
+    <string name="failed_text">Дискът не отговори според очакванията. Опитайте отново или го извадете и го свържете пак.\n\nПодробности: %1$s</string>
+    <string name="flush_failed_text">Дискът не успя да изпразни кеша си, затова моторът продължава да работи. Опитайте отново, преди да го извадите.\n\nПодробности: %1$s</string>
+    <string name="retry">Нов опит</string>
+    <string name="notifications_needed">Dodo Disque работи само чрез известието си: то трябва да бъде разрешено.</string>
+</resources>

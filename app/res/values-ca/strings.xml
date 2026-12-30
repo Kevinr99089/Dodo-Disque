@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Disc connectat</string>
+    <string name="plugged_title">%1$s connectat</string>
+    <string name="plugged_text">Cal expulsar-lo aquí abans de desconnectar-lo.</string>
+    <string name="eject">Expulsa el disc</string>
+    <string name="waiting_title">Esperant el desmuntatge</string>
+    <string name="waiting_text">Toqueu Desmunta a la notificació USB d’Android. Després, el disc s’apagarà tot sol.</string>
+    <string name="open_app">Obre %1$s</string>
+    <string name="open_storage">Obre l’emmagatzematge</string>
+    <string name="cancel">Cancel·la</string>
+    <string name="flushing_title">S’està buidant la memòria cau…</string>
+    <string name="stopping_title">S’està aturant el motor…</string>
+    <string name="working_text">No desconnecteu res encara.</string>
+    <string name="stopped_title">Està dormint</string>
+    <string name="stopped_text">El disc es pot desconnectar quan deixi de vibrar. Fins llavors, Dodo Disque el manté apagat.</string>
+    <string name="flushed_title">Memòria cau buida, motor tossut</string>
+    <string name="flushed_text">Tot està escrit, però el disc rebutja l’ordre d’aturada. És normal en una memòria USB. Es pot desconnectar.</string>
+    <string name="no_media_title">Lector buit</string>
+    <string name="no_media_text">El dispositiu respon, però no conté cap disc ni targeta.</string>
+    <string name="failed_title">No ha funcionat</string>
+    <string name="failed_text">El disc no ha respost com s’esperava. Torneu-ho a provar, o desconnecteu-lo i torneu-lo a connectar.\n\nDetall: %1$s</string>
+    <string name="flush_failed_text">El disc no ha pogut buidar la memòria cau i el motor continua en marxa. Torneu-ho a provar abans de desconnectar-lo.\n\nDetall: %1$s</string>
+    <string name="retry">Torna-ho a provar</string>
+    <string name="notifications_needed">Dodo Disque només funciona amb la seva notificació: cal permetre-la.</string>
+</resources>

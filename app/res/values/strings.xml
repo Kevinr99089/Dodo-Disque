@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dodo Disque</string>
+    <string name="channel_name">Connected disk</string>
+    <string name="plugged_title">%1$s connected</string>
+    <string name="plugged_text">Eject it here before unplugging it.</string>
+    <string name="eject">Eject the disk</string>
+    <string name="waiting_title">Waiting for the unmount</string>
+    <string name="waiting_text">Tap Unmount in the Android USB notification. The disk will then turn off by itself.</string>
+    <string name="open_app">Open %1$s</string>
+    <string name="open_storage">Open storage</string>
+    <string name="cancel">Cancel</string>
+    <string name="flushing_title">Emptying the cache…</string>
+    <string name="stopping_title">Stopping the motor…</string>
+    <string name="working_text">Do not unplug anything yet.</string>
+    <string name="stopped_title">It is asleep</string>
+    <string name="stopped_text">The disk can be unplugged once it no longer vibrates. Until then, Dodo Disque keeps it off.</string>
+    <string name="flushed_title">Cache empty, stubborn motor</string>
+    <string name="flushed_text">Everything is written, but the disk refuses the stop command. This is normal for a USB stick. It can be unplugged.</string>
+    <string name="no_media_title">Empty reader</string>
+    <string name="no_media_text">The device answers, but there is no disk or card inside.</string>
+    <string name="failed_title">It did not work</string>
+    <string name="failed_text">The disk did not answer as expected. Try again, or unplug it and plug it back in.\n\nDetail: %1$s</string>
+    <string name="flush_failed_text">The disk could not write out its cache, so the motor was left running. Try again before unplugging it.\n\nDetail: %1$s</string>
+    <string name="retry">Try again</string>
+    <string name="notifications_needed">Dodo Disque only works through its notification: it must be allowed.</string>
+</resources>

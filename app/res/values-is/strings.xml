@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Tengdur diskur</string>
+    <string name="plugged_title">%1$s tengdur</string>
+    <string name="plugged_text">Taktu diskinn út hér áður en þú aftengir hann.</string>
+    <string name="eject">Taka diskinn út</string>
+    <string name="waiting_title">Beðið eftir aftengingu í kerfinu</string>
+    <string name="waiting_text">Ýttu á hnappinn til að aftengja í USB-tilkynningu Android. Diskurinn slekkur svo á sér sjálfur.</string>
+    <string name="open_app">Opna %1$s</string>
+    <string name="open_storage">Opna geymslu</string>
+    <string name="cancel">Hætta við</string>
+    <string name="flushing_title">Tæmi skyndiminnið…</string>
+    <string name="stopping_title">Stöðva mótorinn…</string>
+    <string name="working_text">Ekki taka neitt úr sambandi strax.</string>
+    <string name="stopped_title">Hann sefur</string>
+    <string name="stopped_text">Taka má diskinn úr sambandi þegar hann hættir að titra. Þangað til heldur Dodo Disque slökkt á honum.</string>
+    <string name="flushed_title">Tómt skyndiminni, þrjóskur mótor</string>
+    <string name="flushed_text">Allt hefur verið skrifað en diskurinn neitar að stöðvast. Það er eðlilegt fyrir USB-lykil. Það má taka hann úr sambandi.</string>
+    <string name="no_media_title">Tómur lesari</string>
+    <string name="no_media_text">Tækið svarar en í því er hvorki diskur né kort.</string>
+    <string name="failed_title">Það tókst ekki</string>
+    <string name="failed_text">Diskurinn svaraði ekki eins og búist var við. Reyndu aftur eða taktu hann úr sambandi og tengdu hann á ný.\n\nNánar: %1$s</string>
+    <string name="flush_failed_text">Diskurinn gat ekki tæmt skyndiminnið og mótorinn er því enn í gangi. Reyndu aftur áður en þú tekur hann úr sambandi.\n\nNánar: %1$s</string>
+    <string name="retry">Reyna aftur</string>
+    <string name="notifications_needed">Dodo Disque virkar aðeins í gegnum tilkynninguna sína: leyfa þarf hana.</string>
+</resources>

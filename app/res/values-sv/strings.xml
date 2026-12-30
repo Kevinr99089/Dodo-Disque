@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Ansluten disk</string>
+    <string name="plugged_title">%1$s ansluten</string>
+    <string name="plugged_text">Mata ut den här innan du kopplar ur den.</string>
+    <string name="eject">Mata ut disken</string>
+    <string name="waiting_title">Väntar på avmontering</string>
+    <string name="waiting_text">Tryck på Avmontera i Androids USB-avisering. Disken stängs sedan av av sig själv.</string>
+    <string name="open_app">Öppna %1$s</string>
+    <string name="open_storage">Öppna lagring</string>
+    <string name="cancel">Avbryt</string>
+    <string name="flushing_title">Tömmer cachen…</string>
+    <string name="stopping_title">Stoppar motorn…</string>
+    <string name="working_text">Koppla inte ur något än.</string>
+    <string name="stopped_title">Den sover</string>
+    <string name="stopped_text">Disken kan kopplas ur när den slutat vibrera. Tills dess håller Dodo Disque den avstängd.</string>
+    <string name="flushed_title">Tom cache, envis motor</string>
+    <string name="flushed_text">Allt är skrivet, men disken vägrar stoppkommandot. Det är normalt för ett USB-minne. Den kan kopplas ur.</string>
+    <string name="no_media_title">Tom läsare</string>
+    <string name="no_media_text">Enheten svarar, men det finns ingen disk eller kort i den.</string>
+    <string name="failed_title">Det gick inte</string>
+    <string name="failed_text">Disken svarade inte som väntat. Försök igen, eller koppla ur den och anslut den på nytt.\n\nDetalj: %1$s</string>
+    <string name="flush_failed_text">Disken kunde inte tömma sin cache, så motorn är fortfarande igång. Försök igen innan du kopplar ur den.\n\nDetalj: %1$s</string>
+    <string name="retry">Försök igen</string>
+    <string name="notifications_needed">Dodo Disque fungerar bara via sin avisering: den måste tillåtas.</string>
+</resources>

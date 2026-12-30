@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Повезан диск</string>
+    <string name="plugged_title">Повезано: %1$s</string>
+    <string name="plugged_text">Избаците га овде пре искључивања.</string>
+    <string name="eject">Избаци диск</string>
+    <string name="waiting_title">Чека се уклањање из система</string>
+    <string name="waiting_text">Додирните Уклони у USB обавештењу Android-а. Диск ће се затим сам угасити.</string>
+    <string name="open_app">Отвори %1$s</string>
+    <string name="open_storage">Отвори меморију</string>
+    <string name="cancel">Откажи</string>
+    <string name="flushing_title">Пражњење кеша…</string>
+    <string name="stopping_title">Заустављање мотора…</string>
+    <string name="working_text">Још ништа не искључујте.</string>
+    <string name="stopped_title">Диск спава</string>
+    <string name="stopped_text">Диск може да се искључи кад престане да вибрира. До тада га Dodo Disque држи угашеним.</string>
+    <string name="flushed_title">Кеш празан, мотор тврдоглав</string>
+    <string name="flushed_text">Све је уписано, али диск одбија команду за заустављање. То је нормално за USB флеш. Може да се искључи.</string>
+    <string name="no_media_title">Празан читач</string>
+    <string name="no_media_text">Уређај одговара, али у њему нема ни диска ни картице.</string>
+    <string name="failed_title">Није успело</string>
+    <string name="failed_text">Диск није одговорио како се очекивало. Покушајте поново или га искључите па поново прикључите.\n\nДетаљ: %1$s</string>
+    <string name="flush_failed_text">Диск није успео да испразни кеш, па мотор и даље ради. Покушајте поново пре искључивања.\n\nДетаљ: %1$s</string>
+    <string name="retry">Покушај поново</string>
+    <string name="notifications_needed">Dodo Disque ради само преко свог обавештења: потребно је дозволити га.</string>
+</resources>

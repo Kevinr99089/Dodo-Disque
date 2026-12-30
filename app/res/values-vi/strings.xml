@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Ổ đĩa đã kết nối</string>
+    <string name="plugged_title">Đã kết nối %1$s</string>
+    <string name="plugged_text">Hãy tháo tại đây trước khi rút ổ đĩa.</string>
+    <string name="eject">Tháo ổ đĩa</string>
+    <string name="waiting_title">Đang chờ ngắt kết nối</string>
+    <string name="waiting_text">Nhấn nút ngắt kết nối trong thông báo USB của Android. Sau đó ổ đĩa sẽ tự tắt.</string>
+    <string name="open_app">Mở %1$s</string>
+    <string name="open_storage">Mở bộ nhớ</string>
+    <string name="cancel">Hủy</string>
+    <string name="flushing_title">Đang xả bộ nhớ đệm…</string>
+    <string name="stopping_title">Đang dừng động cơ…</string>
+    <string name="working_text">Chưa rút gì ra vội.</string>
+    <string name="stopped_title">Ổ đĩa đang ngủ</string>
+    <string name="stopped_text">Có thể rút ổ đĩa khi nó không còn rung. Cho đến lúc đó, Dodo Disque giữ cho ổ đĩa luôn tắt.</string>
+    <string name="flushed_title">Bộ nhớ đệm trống, động cơ cứng đầu</string>
+    <string name="flushed_text">Mọi thứ đã được ghi, nhưng ổ đĩa từ chối lệnh dừng. Điều này là bình thường với USB. Có thể rút ra.</string>
+    <string name="no_media_title">Đầu đọc trống</string>
+    <string name="no_media_text">Thiết bị có phản hồi, nhưng không có ổ đĩa hay thẻ nào bên trong.</string>
+    <string name="failed_title">Không thành công</string>
+    <string name="failed_text">Ổ đĩa không phản hồi như mong đợi. Hãy thử lại, hoặc rút ra rồi cắm lại.\n\nChi tiết: %1$s</string>
+    <string name="flush_failed_text">Ổ đĩa không xả được bộ nhớ đệm nên động cơ vẫn đang chạy. Hãy thử lại trước khi rút.\n\nChi tiết: %1$s</string>
+    <string name="retry">Thử lại</string>
+    <string name="notifications_needed">Dodo Disque chỉ hoạt động qua thông báo: cần cho phép thông báo.</string>
+</resources>

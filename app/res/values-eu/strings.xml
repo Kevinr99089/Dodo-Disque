@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Konektatutako diskoa</string>
+    <string name="plugged_title">%1$s konektatuta</string>
+    <string name="plugged_text">Egotzi hemen, deskonektatu aurretik.</string>
+    <string name="eject">Egotzi diskoa</string>
+    <string name="waiting_title">Desmuntatzeko zain</string>
+    <string name="waiting_text">Sakatu Desmuntatu Android-en USB jakinarazpenean. Ondoren, diskoa bere kabuz itzaliko da.</string>
+    <string name="open_app">Ireki %1$s</string>
+    <string name="open_storage">Ireki biltegiratzea</string>
+    <string name="cancel">Utzi</string>
+    <string name="flushing_title">Cachea husten…</string>
+    <string name="stopping_title">Motorra gelditzen…</string>
+    <string name="working_text">Ez deskonektatu ezer oraindik.</string>
+    <string name="stopped_title">Lo dago</string>
+    <string name="stopped_text">Diskoa deskonektatu daiteke dardaratzeari uzten dionean. Ordura arte, Dodo Disque aplikazioak itzalita edukiko du.</string>
+    <string name="flushed_title">Cachea hutsik, motorra egoskor</string>
+    <string name="flushed_text">Dena idatzita dago, baina diskoak ez du gelditzeko agindua onartzen. Ohikoa da USB memoria batean. Deskonektatu daiteke.</string>
+    <string name="no_media_title">Irakurgailu hutsa</string>
+    <string name="no_media_text">Gailuak erantzuten du, baina ez dago diskorik edo txartelik barruan.</string>
+    <string name="failed_title">Ez du funtzionatu</string>
+    <string name="failed_text">Diskoak ez du espero bezala erantzun. Saiatu berriro, edo deskonektatu eta konektatu berriz.\n\nXehetasuna: %1$s</string>
+    <string name="flush_failed_text">Diskoak ezin izan du cachea hustu, eta motorra martxan dago oraindik. Saiatu berriro deskonektatu aurretik.\n\nXehetasuna: %1$s</string>
+    <string name="retry">Saiatu berriro</string>
+    <string name="notifications_needed">Dodo Disque jakinarazpenaren bidez bakarrik dabil: baimendu egin behar da.</string>
+</resources>

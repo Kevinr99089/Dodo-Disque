@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Pievienots disks</string>
+    <string name="plugged_title">Pievienots: %1$s</string>
+    <string name="plugged_text">Pirms atvienošanas izņemiet to šeit.</string>
+    <string name="eject">Izņemt disku</string>
+    <string name="waiting_title">Gaida atvienošanu sistēmā</string>
+    <string name="waiting_text">Pieskarieties atvienošanas pogai Android USB paziņojumā. Pēc tam disks izslēgsies pats.</string>
+    <string name="open_app">Atvērt %1$s</string>
+    <string name="open_storage">Atvērt krātuvi</string>
+    <string name="cancel">Atcelt</string>
+    <string name="flushing_title">Iztukšo kešatmiņu…</string>
+    <string name="stopping_title">Aptur motoru…</string>
+    <string name="working_text">Pagaidām neko neatvienojiet.</string>
+    <string name="stopped_title">Disks guļ</string>
+    <string name="stopped_text">Disku var atvienot, kad tas vairs nevibrē. Līdz tam Dodo Disque tur to izslēgtu.</string>
+    <string name="flushed_title">Kešatmiņa tukša, motors spītīgs</string>
+    <string name="flushed_text">Viss ir ierakstīts, bet disks noraida apturēšanas komandu. USB zibatmiņai tas ir normāli. To var atvienot.</string>
+    <string name="no_media_title">Tukšs lasītājs</string>
+    <string name="no_media_text">Ierīce atbild, bet tajā nav ne diska, ne kartes.</string>
+    <string name="failed_title">Neizdevās</string>
+    <string name="failed_text">Disks neatbildēja, kā paredzēts. Mēģiniet vēlreiz vai atvienojiet to un pievienojiet no jauna.\n\nDetaļas: %1$s</string>
+    <string name="flush_failed_text">Disks nevarēja iztukšot kešatmiņu, tāpēc motors turpina darboties. Pirms atvienošanas mēģiniet vēlreiz.\n\nDetaļas: %1$s</string>
+    <string name="retry">Mēģināt vēlreiz</string>
+    <string name="notifications_needed">Dodo Disque darbojas tikai ar savu paziņojumu: tas ir jāatļauj.</string>
+</resources>

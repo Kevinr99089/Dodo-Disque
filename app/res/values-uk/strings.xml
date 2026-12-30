@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Підключений диск</string>
+    <string name="plugged_title">Підключено: %1$s</string>
+    <string name="plugged_text">Вилучіть його тут, перш ніж від’єднувати.</string>
+    <string name="eject">Вилучити диск</string>
+    <string name="waiting_title">Очікування відключення в системі</string>
+    <string name="waiting_text">Торкніться кнопки відключення в USB-сповіщенні Android. Потім диск вимкнеться сам.</string>
+    <string name="open_app">Відкрити %1$s</string>
+    <string name="open_storage">Відкрити сховище</string>
+    <string name="cancel">Скасувати</string>
+    <string name="flushing_title">Очищення кешу…</string>
+    <string name="stopping_title">Зупинка двигуна…</string>
+    <string name="working_text">Поки що нічого не від’єднуйте.</string>
+    <string name="stopped_title">Диск спить</string>
+    <string name="stopped_text">Диск можна від’єднати, щойно він перестане вібрувати. До того часу Dodo Disque тримає його вимкненим.</string>
+    <string name="flushed_title">Кеш порожній, двигун упертий</string>
+    <string name="flushed_text">Усе записано, але диск відхиляє команду зупинки. Для USB-флешки це нормально. Його можна від’єднати.</string>
+    <string name="no_media_title">Порожній зчитувач</string>
+    <string name="no_media_text">Пристрій відповідає, але в ньому немає ні диска, ні картки.</string>
+    <string name="failed_title">Не вийшло</string>
+    <string name="failed_text">Диск відповів не так, як очікувалося. Спробуйте ще раз або від’єднайте його та підключіть знову.\n\nПодробиці: %1$s</string>
+    <string name="flush_failed_text">Диск не зміг записати дані з кешу, тому двигун продовжує працювати. Спробуйте ще раз, перш ніж від’єднувати.\n\nПодробиці: %1$s</string>
+    <string name="retry">Спробувати ще раз</string>
+    <string name="notifications_needed">Dodo Disque працює лише через своє сповіщення: його потрібно дозволити.</string>
+</resources>

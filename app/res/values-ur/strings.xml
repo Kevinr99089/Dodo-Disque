@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">منسلک ڈسک</string>
+    <string name="plugged_title">%1$s منسلک ہو گئی</string>
+    <string name="plugged_text">نکالنے سے پہلے اسے یہاں سے ایجیکٹ کریں۔</string>
+    <string name="eject">ڈسک ایجیکٹ کریں</string>
+    <string name="waiting_title">اَن ماؤنٹ ہونے کا انتظار ہے</string>
+    <string name="waiting_text">Android کی USB اطلاع میں اَن ماؤنٹ کے بٹن پر تھپتھپائیں۔ اس کے بعد ڈسک خود بند ہو جائے گی۔</string>
+    <string name="open_app">%1$s کھولیں</string>
+    <string name="open_storage">اسٹوریج کھولیں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="flushing_title">کیش خالی ہو رہا ہے…</string>
+    <string name="stopping_title">موٹر رک رہی ہے…</string>
+    <string name="working_text">ابھی کچھ نہ نکالیں۔</string>
+    <string name="stopped_title">ڈسک سو رہی ہے</string>
+    <string name="stopped_text">جب ڈسک کی تھرتھراہٹ رک جائے تو اسے نکالا جا سکتا ہے۔ تب تک Dodo Disque اسے بند رکھتا ہے۔</string>
+    <string name="flushed_title">کیش خالی، موٹر ضدی</string>
+    <string name="flushed_text">سب کچھ لکھا جا چکا ہے، لیکن ڈسک رکنے کا حکم نہیں مان رہی۔ USB اسٹک کے لیے یہ معمول کی بات ہے۔ اسے نکالا جا سکتا ہے۔</string>
+    <string name="no_media_title">خالی ریڈر</string>
+    <string name="no_media_text">آلہ جواب دے رہا ہے، لیکن اس میں کوئی ڈسک یا کارڈ نہیں ہے۔</string>
+    <string name="failed_title">کام نہیں ہوا</string>
+    <string name="failed_text">ڈسک نے توقع کے مطابق جواب نہیں دیا۔ دوبارہ کوشش کریں، یا اسے نکال کر دوبارہ لگائیں۔\n\nتفصیل: %1$s</string>
+    <string name="flush_failed_text">ڈسک اپنا کیش خالی نہیں کر سکی، اس لیے موٹر چل رہی ہے۔ نکالنے سے پہلے دوبارہ کوشش کریں۔\n\nتفصیل: %1$s</string>
+    <string name="retry">دوبارہ کوشش کریں</string>
+    <string name="notifications_needed">Dodo Disque صرف اپنی اطلاع کے ذریعے کام کرتا ہے: اس کی اجازت دینا ضروری ہے۔</string>
+</resources>

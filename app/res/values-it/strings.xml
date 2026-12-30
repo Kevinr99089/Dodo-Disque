@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Disco collegato</string>
+    <string name="plugged_title">%1$s collegato</string>
+    <string name="plugged_text">Espellerlo qui prima di scollegarlo.</string>
+    <string name="eject">Espelli il disco</string>
+    <string name="waiting_title">In attesa dello smontaggio</string>
+    <string name="waiting_text">Toccare Smonta nella notifica USB di Android. Il disco si spegnerà poi da solo.</string>
+    <string name="open_app">Apri %1$s</string>
+    <string name="open_storage">Apri archiviazione</string>
+    <string name="cancel">Annulla</string>
+    <string name="flushing_title">Svuotamento della cache…</string>
+    <string name="stopping_title">Arresto del motore…</string>
+    <string name="working_text">Non scollegare ancora nulla.</string>
+    <string name="stopped_title">Sta dormendo</string>
+    <string name="stopped_text">Il disco può essere scollegato quando non vibra più. Fino ad allora, Dodo Disque lo tiene spento.</string>
+    <string name="flushed_title">Cache vuota, motore testardo</string>
+    <string name="flushed_text">Tutto è stato scritto, ma il disco rifiuta il comando di arresto. È normale per una chiavetta USB. Può essere scollegato.</string>
+    <string name="no_media_title">Lettore vuoto</string>
+    <string name="no_media_text">Il dispositivo risponde, ma non contiene né dischi né schede.</string>
+    <string name="failed_title">Non ha funzionato</string>
+    <string name="failed_text">Il disco non ha risposto come previsto. Riprovare, oppure scollegarlo e ricollegarlo.\n\nDettaglio: %1$s</string>
+    <string name="flush_failed_text">Il disco non è riuscito a svuotare la cache, quindi il motore è rimasto acceso. Riprovare prima di scollegarlo.\n\nDettaglio: %1$s</string>
+    <string name="retry">Riprova</string>
+    <string name="notifications_needed">Dodo Disque funziona solo tramite la sua notifica: bisogna consentirla.</string>
+</resources>

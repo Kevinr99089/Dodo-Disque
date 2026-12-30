@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">সংযুক্ত ডিস্ক</string>
+    <string name="plugged_title">%1$s সংযুক্ত হয়েছে</string>
+    <string name="plugged_text">খোলার আগে এখান থেকে ইজেক্ট করুন।</string>
+    <string name="eject">ডিস্ক ইজেক্ট করুন</string>
+    <string name="waiting_title">আনমাউন্টের অপেক্ষায়</string>
+    <string name="waiting_text">Android-এর USB বিজ্ঞপ্তিতে আনমাউন্ট বোতামে ট্যাপ করুন। এরপর ডিস্কটি নিজে থেকেই বন্ধ হবে।</string>
+    <string name="open_app">%1$s খুলুন</string>
+    <string name="open_storage">স্টোরেজ খুলুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="flushing_title">ক্যাশ খালি হচ্ছে…</string>
+    <string name="stopping_title">মোটর থামছে…</string>
+    <string name="working_text">এখনই কিছু খুলবেন না।</string>
+    <string name="stopped_title">ডিস্ক ঘুমাচ্ছে</string>
+    <string name="stopped_text">ডিস্কের কাঁপুনি থেমে গেলে সেটি খোলা যাবে। ততক্ষণ Dodo Disque এটিকে বন্ধ রাখে।</string>
+    <string name="flushed_title">ক্যাশ খালি, মোটর একগুঁয়ে</string>
+    <string name="flushed_text">সবকিছু লেখা হয়েছে, কিন্তু ডিস্ক থামার নির্দেশ মানছে না। USB স্টিকের ক্ষেত্রে এটি স্বাভাবিক। এটি খোলা যাবে।</string>
+    <string name="no_media_title">খালি রিডার</string>
+    <string name="no_media_text">ডিভাইস সাড়া দিচ্ছে, কিন্তু এতে কোনো ডিস্ক বা কার্ড নেই।</string>
+    <string name="failed_title">কাজ হয়নি</string>
+    <string name="failed_text">ডিস্ক প্রত্যাশামতো সাড়া দেয়নি। আবার চেষ্টা করুন, অথবা খুলে আবার লাগান।\n\nবিস্তারিত: %1$s</string>
+    <string name="flush_failed_text">ডিস্ক তার ক্যাশ খালি করতে পারেনি, তাই মোটর চলছে। খোলার আগে আবার চেষ্টা করুন।\n\nবিস্তারিত: %1$s</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="notifications_needed">Dodo Disque শুধু তার বিজ্ঞপ্তির মাধ্যমে কাজ করে: এটির অনুমতি দিতে হবে।</string>
+</resources>

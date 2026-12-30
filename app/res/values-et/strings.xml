@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Ühendatud ketas</string>
+    <string name="plugged_title">Ühendatud: %1$s</string>
+    <string name="plugged_text">Väljuta see siin enne lahtiühendamist.</string>
+    <string name="eject">Väljuta ketas</string>
+    <string name="waiting_title">Süsteemist eemaldamise ootel</string>
+    <string name="waiting_text">Puuduta Androidi USB-teavituses eemaldamise nuppu. Seejärel lülitub ketas ise välja.</string>
+    <string name="open_app">Ava %1$s</string>
+    <string name="open_storage">Ava salvestusruum</string>
+    <string name="cancel">Tühista</string>
+    <string name="flushing_title">Vahemälu tühjendamine…</string>
+    <string name="stopping_title">Mootori peatamine…</string>
+    <string name="working_text">Ära veel midagi lahti ühenda.</string>
+    <string name="stopped_title">Ketas magab</string>
+    <string name="stopped_text">Ketta võib lahti ühendada, kui see enam ei värise. Seni hoiab Dodo Disque selle väljas.</string>
+    <string name="flushed_title">Vahemälu tühi, mootor kangekaelne</string>
+    <string name="flushed_text">Kõik on kirjutatud, kuid ketas keeldub peatumiskäsust. USB-mälupulga puhul on see tavaline. Selle võib lahti ühendada.</string>
+    <string name="no_media_title">Tühi lugeja</string>
+    <string name="no_media_text">Seade vastab, kuid selles pole ketast ega kaarti.</string>
+    <string name="failed_title">Ei õnnestunud</string>
+    <string name="failed_text">Ketas ei vastanud ootuspäraselt. Proovi uuesti või ühenda see lahti ja siis uuesti külge.\n\nÜksikasjad: %1$s</string>
+    <string name="flush_failed_text">Ketas ei suutnud vahemälu tühjendada, seega mootor töötab edasi. Proovi enne lahtiühendamist uuesti.\n\nÜksikasjad: %1$s</string>
+    <string name="retry">Proovi uuesti</string>
+    <string name="notifications_needed">Dodo Disque töötab ainult oma teavituse kaudu: see tuleb lubada.</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Tilkoblet disk</string>
+    <string name="plugged_title">%1$s tilkoblet</string>
+    <string name="plugged_text">Løs den ut her før den kobles fra.</string>
+    <string name="eject">Løs ut disken</string>
+    <string name="waiting_title">Venter på avmontering</string>
+    <string name="waiting_text">Trykk på Avmonter i USB-varselet fra Android. Disken slår seg deretter av selv.</string>
+    <string name="open_app">Åpne %1$s</string>
+    <string name="open_storage">Åpne lagring</string>
+    <string name="cancel">Avbryt</string>
+    <string name="flushing_title">Tømmer hurtigbufferen…</string>
+    <string name="stopping_title">Stopper motoren…</string>
+    <string name="working_text">Ikke koble fra noe ennå.</string>
+    <string name="stopped_title">Den sover</string>
+    <string name="stopped_text">Disken kan kobles fra når den ikke lenger vibrerer. Inntil da holder Dodo Disque den avslått.</string>
+    <string name="flushed_title">Tom buffer, sta motor</string>
+    <string name="flushed_text">Alt er skrevet, men disken nekter å stoppe. Det er normalt for en minnepinne. Den kan kobles fra.</string>
+    <string name="no_media_title">Tom leser</string>
+    <string name="no_media_text">Enheten svarer, men det er verken disk eller kort i den.</string>
+    <string name="failed_title">Det virket ikke</string>
+    <string name="failed_text">Disken svarte ikke som forventet. Prøv igjen, eller koble den fra og til på nytt.\n\nDetalj: %1$s</string>
+    <string name="flush_failed_text">Disken klarte ikke å tømme hurtigbufferen, så motoren går fortsatt. Prøv igjen før den kobles fra.\n\nDetalj: %1$s</string>
+    <string name="retry">Prøv igjen</string>
+    <string name="notifications_needed">Dodo Disque virker bare via varselet sitt: Det må tillates.</string>
+</resources>

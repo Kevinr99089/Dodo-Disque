@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Csatlakoztatott lemez</string>
+    <string name="plugged_title">Csatlakoztatva: %1$s</string>
+    <string name="plugged_text">Kihúzás előtt itt kell kiadni.</string>
+    <string name="eject">Lemez kiadása</string>
+    <string name="waiting_title">Várakozás a leválasztásra</string>
+    <string name="waiting_text">Koppintson a Leválasztás gombra az Android USB-értesítésében. A lemez ezután magától leáll.</string>
+    <string name="open_app">Megnyitás: %1$s</string>
+    <string name="open_storage">Tárhely megnyitása</string>
+    <string name="cancel">Mégse</string>
+    <string name="flushing_title">Gyorsítótár ürítése…</string>
+    <string name="stopping_title">Motor leállítása…</string>
+    <string name="working_text">Még ne húzzon ki semmit.</string>
+    <string name="stopped_title">A lemez alszik</string>
+    <string name="stopped_text">A lemez kihúzható, amint már nem rezeg. Addig a Dodo Disque kikapcsolva tartja.</string>
+    <string name="flushed_title">Üres gyorsítótár, makacs motor</string>
+    <string name="flushed_text">Minden adat ki van írva, de a lemez elutasítja a leállítást. USB-kulcsnál ez normális. Kihúzható.</string>
+    <string name="no_media_title">Üres olvasó</string>
+    <string name="no_media_text">Az eszköz válaszol, de nincs benne sem lemez, sem kártya.</string>
+    <string name="failed_title">Nem sikerült</string>
+    <string name="failed_text">A lemez nem a várt módon válaszolt. Próbálja újra, vagy húzza ki, majd csatlakoztassa ismét.\n\nRészletek: %1$s</string>
+    <string name="flush_failed_text">A lemez nem tudta kiüríteni a gyorsítótárát, ezért a motor tovább jár. Kihúzás előtt próbálja újra.\n\nRészletek: %1$s</string>
+    <string name="retry">Újra</string>
+    <string name="notifications_needed">A Dodo Disque csak az értesítésén keresztül működik: engedélyezni kell.</string>
+</resources>

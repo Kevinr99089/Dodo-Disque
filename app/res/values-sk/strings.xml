@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Pripojený disk</string>
+    <string name="plugged_title">Pripojené: %1$s</string>
+    <string name="plugged_text">Pred odpojením ho vysuňte tu.</string>
+    <string name="eject">Vysunúť disk</string>
+    <string name="waiting_title">Čaká sa na odpojenie v systéme</string>
+    <string name="waiting_text">Ťuknite na Odpojiť v upozornení USB systému Android. Disk sa potom vypne sám.</string>
+    <string name="open_app">Otvoriť %1$s</string>
+    <string name="open_storage">Otvoriť úložisko</string>
+    <string name="cancel">Zrušiť</string>
+    <string name="flushing_title">Vyprázdňuje sa vyrovnávacia pamäť…</string>
+    <string name="stopping_title">Zastavuje sa motor…</string>
+    <string name="working_text">Zatiaľ nič nevyťahujte.</string>
+    <string name="stopped_title">Disk spí</string>
+    <string name="stopped_text">Disk možno vytiahnuť, keď prestane vibrovať. Dovtedy ho Dodo Disque drží vypnutý.</string>
+    <string name="flushed_title">Pamäť prázdna, motor tvrdohlavý</string>
+    <string name="flushed_text">Všetko je zapísané, ale disk odmieta príkaz na zastavenie. Pri USB kľúči je to normálne. Možno ho vytiahnuť.</string>
+    <string name="no_media_title">Prázdna čítačka</string>
+    <string name="no_media_text">Zariadenie odpovedá, ale nie je v ňom disk ani karta.</string>
+    <string name="failed_title">Nepodarilo sa</string>
+    <string name="failed_text">Disk neodpovedal podľa očakávania. Skúste to znova alebo ho vytiahnite a znova pripojte.\n\nPodrobnosti: %1$s</string>
+    <string name="flush_failed_text">Disk nedokázal vyprázdniť vyrovnávaciu pamäť, preto motor zostal v chode. Skôr než ho vytiahnete, skúste to znova.\n\nPodrobnosti: %1$s</string>
+    <string name="retry">Skúsiť znova</string>
+    <string name="notifications_needed">Dodo Disque funguje iba cez svoje upozornenie: treba ho povoliť.</string>
+</resources>

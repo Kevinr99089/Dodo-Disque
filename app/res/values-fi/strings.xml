@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Liitetty levy</string>
+    <string name="plugged_title">%1$s liitetty</string>
+    <string name="plugged_text">Poista levy käytöstä täällä ennen irrottamista.</string>
+    <string name="eject">Poista levy</string>
+    <string name="waiting_title">Odotetaan irrottamista järjestelmästä</string>
+    <string name="waiting_text">Napauta Androidin USB-ilmoituksessa Poista käytöstä. Levy sammuu sen jälkeen itsestään.</string>
+    <string name="open_app">Avaa %1$s</string>
+    <string name="open_storage">Avaa tallennustila</string>
+    <string name="cancel">Peruuta</string>
+    <string name="flushing_title">Tyhjennetään välimuistia…</string>
+    <string name="stopping_title">Pysäytetään moottoria…</string>
+    <string name="working_text">Älä irrota vielä mitään.</string>
+    <string name="stopped_title">Se nukkuu</string>
+    <string name="stopped_text">Levyn voi irrottaa, kun se ei enää värise. Siihen asti Dodo Disque pitää sen sammutettuna.</string>
+    <string name="flushed_title">Välimuisti tyhjä, moottori itsepäinen</string>
+    <string name="flushed_text">Kaikki on kirjoitettu, mutta levy ei hyväksy pysäytyskäskyä. Se on normaalia USB-tikulle. Sen voi irrottaa.</string>
+    <string name="no_media_title">Tyhjä lukija</string>
+    <string name="no_media_text">Laite vastaa, mutta siinä ei ole levyä eikä korttia.</string>
+    <string name="failed_title">Ei onnistunut</string>
+    <string name="failed_text">Levy ei vastannut odotetusti. Yritä uudelleen, tai irrota levy ja liitä se uudelleen.\n\nLisätieto: %1$s</string>
+    <string name="flush_failed_text">Levy ei pystynyt tyhjentämään välimuistiaan, joten moottori jäi käyntiin. Yritä uudelleen ennen irrottamista.\n\nLisätieto: %1$s</string>
+    <string name="retry">Yritä uudelleen</string>
+    <string name="notifications_needed">Dodo Disque toimii vain ilmoituksensa kautta: se on sallittava.</string>
+</resources>

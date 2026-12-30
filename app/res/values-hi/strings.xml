@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">कनेक्ट की गई डिस्क</string>
+    <string name="plugged_title">%1$s कनेक्ट हुई</string>
+    <string name="plugged_text">निकालने से पहले इसे यहाँ से इजेक्ट करें।</string>
+    <string name="eject">डिस्क इजेक्ट करें</string>
+    <string name="waiting_title">अनमाउंट होने का इंतज़ार है</string>
+    <string name="waiting_text">Android की USB सूचना में अनमाउंट बटन पर टैप करें। इसके बाद डिस्क अपने आप बंद हो जाएगी।</string>
+    <string name="open_app">%1$s खोलें</string>
+    <string name="open_storage">स्टोरेज खोलें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="flushing_title">कैश खाली हो रहा है…</string>
+    <string name="stopping_title">मोटर रुक रही है…</string>
+    <string name="working_text">अभी कुछ भी न निकालें।</string>
+    <string name="stopped_title">डिस्क सो रही है</string>
+    <string name="stopped_text">जब डिस्क में कंपन बंद हो जाए, तब उसे निकाला जा सकता है। तब तक Dodo Disque उसे बंद रखता है।</string>
+    <string name="flushed_title">कैश खाली, मोटर ज़िद्दी</string>
+    <string name="flushed_text">सब कुछ लिखा जा चुका है, लेकिन डिस्क रुकने का आदेश नहीं मान रही। USB स्टिक के लिए यह सामान्य है। इसे निकाला जा सकता है।</string>
+    <string name="no_media_title">खाली रीडर</string>
+    <string name="no_media_text">डिवाइस जवाब दे रहा है, लेकिन उसमें कोई डिस्क या कार्ड नहीं है।</string>
+    <string name="failed_title">काम नहीं बना</string>
+    <string name="failed_text">डिस्क ने उम्मीद के मुताबिक जवाब नहीं दिया। फिर से कोशिश करें, या उसे निकालकर दोबारा लगाएँ।\n\nविवरण: %1$s</string>
+    <string name="flush_failed_text">डिस्क अपना कैश खाली नहीं कर पाई, इसलिए मोटर चल रही है। निकालने से पहले फिर से कोशिश करें।\n\nविवरण: %1$s</string>
+    <string name="retry">फिर से कोशिश करें</string>
+    <string name="notifications_needed">Dodo Disque केवल अपनी सूचना के ज़रिए काम करता है: इसकी अनुमति देनी होगी।</string>
+</resources>
