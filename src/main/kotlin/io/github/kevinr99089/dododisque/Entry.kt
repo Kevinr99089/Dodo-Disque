@@ -12,6 +12,7 @@ import android.hardware.usb.UsbDevice
 import android.hardware.usb.UsbManager
 import android.os.Build
 import android.os.Bundle
+import android.provider.Settings
 import android.widget.Toast
 
 private fun Context.announceDisks() {
@@ -28,11 +29,12 @@ class UsbReceiver : BroadcastReceiver() {
     }
 }
 
-class PlugActivity : Activity() {
+abstract class WakeActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (canNotify()) {
             announceDisks()
+            onReady()
             finish()
         } else if (savedInstanceState == null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 0)
@@ -40,13 +42,37 @@ class PlugActivity : Activity() {
     }
 
     override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray) {
-        if (canNotify()) announceDisks()
-        else Toast.makeText(this, R.string.notifications_needed, Toast.LENGTH_LONG).show()
+        if (canNotify()) {
+            announceDisks()
+            onReady()
+        } else {
+            Toast.makeText(this, R.string.notifications_needed, Toast.LENGTH_LONG).show()
+            onRefused()
+        }
         finish()
     }
 
+    protected open fun onReady() = Unit
+
+    protected open fun onRefused() = Unit
+
     private fun canNotify() = Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
         checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
+}
+
+class PlugActivity : WakeActivity()
+
+class SetupActivity : WakeActivity() {
+    override fun onReady() {
+        if (getSystemService(UsbManager::class.java).storageDevices().isNotEmpty()) return
+        Toast.makeText(this, R.string.ready, Toast.LENGTH_LONG).show()
+    }
+
+    override fun onRefused() {
+        startActivity(
+            Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, packageName),
+        )
+    }
 }
 
 class AccessActivity : Activity() {

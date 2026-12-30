@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Levy ei pystynyt tyhjentämään välimuistiaan, joten moottori jäi käyntiin. Yritä uudelleen ennen irrottamista.\n\nLisätieto: %1$s</string>
     <string name="retry">Yritä uudelleen</string>
     <string name="notifications_needed">Dodo Disque toimii vain ilmoituksensa kautta: se on sallittava.</string>
+    <string name="waiting_hint">Eikö mitään tapahdu? Jos kopiointi ei ole käynnissä, napauta ”%1$s”.</string>
+    <string name="force">Pakota</string>
+    <string name="ready">Dodo Disque on valmis. Ilmoitus tulee näkyviin, kun levy liitetään.</string>
 </resources>

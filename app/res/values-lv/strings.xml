@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Disks nevarēja iztukšot kešatmiņu, tāpēc motors turpina darboties. Pirms atvienošanas mēģiniet vēlreiz.\n\nDetaļas: %1$s</string>
     <string name="retry">Mēģināt vēlreiz</string>
     <string name="notifications_needed">Dodo Disque darbojas tikai ar savu paziņojumu: tas ir jāatļauj.</string>
+    <string name="waiting_hint">Iestrēdzis? Ja nekas netiek kopēts, pieskarieties “%1$s”.</string>
+    <string name="force">Piespiest</string>
+    <string name="ready">Dodo Disque ir gatavs. Paziņojums parādīsies, kad tiks pievienots disks.</string>
 </resources>

@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Disken klarte ikke å tømme hurtigbufferen, så motoren går fortsatt. Prøv igjen før den kobles fra.\n\nDetalj: %1$s</string>
     <string name="retry">Prøv igjen</string>
     <string name="notifications_needed">Dodo Disque virker bare via varselet sitt: Det må tillates.</string>
+    <string name="waiting_hint">Står det fast? Hvis ingen kopiering pågår, trykk på «%1$s».</string>
+    <string name="force">Tving</string>
+    <string name="ready">Dodo Disque er klar. Varselet vises når en disk kobles til.</string>
 </resources>

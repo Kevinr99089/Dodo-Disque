@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Disk önbelleğini boşaltamadı, bu yüzden motor çalışmaya devam ediyor. Çıkarmadan önce yeniden deneyin.\n\nAyrıntı: %1$s</string>
     <string name="retry">Yeniden dene</string>
     <string name="notifications_needed">Dodo Disque yalnızca bildirimi üzerinden çalışır: bildirime izin verilmelidir.</string>
+    <string name="waiting_hint">Takıldı mı? Devam eden bir kopyalama yoksa “%1$s” düğmesine dokunun.</string>
+    <string name="force">Zorla</string>
+    <string name="ready">Dodo Disque hazır. Bir disk bağlandığında bildirimi görünecek.</string>
 </resources>

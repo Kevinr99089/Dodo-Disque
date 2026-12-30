@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Diskui nepavyko ištuštinti podėlio, todėl variklis tebeveikia. Prieš atjungdami bandykite dar kartą.\n\nIšsamiau: %1$s</string>
     <string name="retry">Bandyti dar kartą</string>
     <string name="notifications_needed">„Dodo Disque“ veikia tik per savo pranešimą: jį reikia leisti.</string>
+    <string name="waiting_hint">Užstrigo? Jei niekas nekopijuojama, bakstelėkite „%1$s“.</string>
+    <string name="force">Priverstinai</string>
+    <string name="ready">„Dodo Disque“ paruošta. Pranešimas pasirodys prijungus diską.</string>
 </resources>

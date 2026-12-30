@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Disk tidak dapat mengosongkan cache, jadi motornya tetap menyala. Coba lagi sebelum mencabutnya.\n\nDetail: %1$s</string>
     <string name="retry">Coba lagi</string>
     <string name="notifications_needed">Dodo Disque hanya bekerja melalui notifikasinya: izinkan notifikasinya.</string>
+    <string name="waiting_hint">Macet? Jika tidak ada penyalinan yang berlangsung, ketuk “%1$s”.</string>
+    <string name="force">Paksa</string>
+    <string name="ready">Dodo Disque siap. Notifikasinya akan muncul saat disk dihubungkan.</string>
 </resources>

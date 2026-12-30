@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Диск не смог записать данные из кэша, поэтому двигатель продолжает работать. Повторите попытку, прежде чем отсоединять его.\n\nПодробности: %1$s</string>
     <string name="retry">Повторить</string>
     <string name="notifications_needed">Dodo Disque работает только через своё уведомление: его нужно разрешить.</string>
+    <string name="waiting_hint">Ничего не происходит? Если файлы не копируются, нажмите «%1$s».</string>
+    <string name="force">Принудительно</string>
+    <string name="ready">Dodo Disque готов. Уведомление появится при подключении диска.</string>
 </resources>

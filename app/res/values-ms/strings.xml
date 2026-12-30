@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Cakera tidak dapat mengosongkan cache, jadi motor masih berjalan. Cuba lagi sebelum mencabutnya.\n\nButiran: %1$s</string>
     <string name="retry">Cuba lagi</string>
     <string name="notifications_needed">Dodo Disque hanya berfungsi melalui pemberitahuannya: pemberitahuan itu mesti dibenarkan.</string>
+    <string name="waiting_hint">Tersekat? Jika tiada penyalinan sedang berjalan, ketik “%1$s”.</string>
+    <string name="force">Paksa</string>
+    <string name="ready">Dodo Disque sudah sedia. Pemberitahuannya akan muncul apabila cakera disambungkan.</string>
 </resources>

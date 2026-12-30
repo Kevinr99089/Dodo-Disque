@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Le disque n’a pas réussi à vider son cache, le moteur n’a donc pas été arrêté. Réessayer avant de débrancher.\n\nDétail : %1$s</string>
     <string name="retry">Réessayer</string>
     <string name="notifications_needed">Dodo Disque ne passe que par sa notification : il faut l’autoriser.</string>
+    <string name="waiting_hint">Ça bloque ? Si aucune copie n’est en cours, appuyer sur « %1$s ».</string>
+    <string name="force">Forcer</string>
+    <string name="ready">Dodo Disque est prêt. Sa notification apparaîtra dès qu’un disque sera branché.</string>
 </resources>

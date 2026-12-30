@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Hindi naubos ng disk ang laman ng cache nito, kaya umaandar pa ang motor. Subukan ulit bago ito bunutin.\n\nDetalye: %1$s</string>
     <string name="retry">Subukan ulit</string>
     <string name="notifications_needed">Gumagana lang ang Dodo Disque sa pamamagitan ng notification nito: kailangan itong payagan.</string>
+    <string name="waiting_hint">Hindi umuusad? Kung walang kinokopya, i-tap ang “%1$s”.</string>
+    <string name="force">Pilitin</string>
+    <string name="ready">Handa na ang Dodo Disque. Lalabas ang notification nito kapag may ikinabit na disk.</string>
 </resources>

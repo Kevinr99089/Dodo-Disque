@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Ο δίσκος δεν μπόρεσε να αδειάσει την κρυφή μνήμη, οπότε το μοτέρ συνεχίζει να λειτουργεί. Δοκιμάστε ξανά πριν τον αποσυνδέσετε.\n\nΛεπτομέρεια: %1$s</string>
     <string name="retry">Νέα προσπάθεια</string>
     <string name="notifications_needed">Το Dodo Disque λειτουργεί μόνο μέσω της ειδοποίησής του: πρέπει να επιτραπεί.</string>
+    <string name="waiting_hint">Κόλλησε; Αν δεν γίνεται αντιγραφή, πατήστε «%1$s».</string>
+    <string name="force">Εξαναγκασμός</string>
+    <string name="ready">Το Dodo Disque είναι έτοιμο. Η ειδοποίηση θα εμφανιστεί μόλις συνδεθεί ένας δίσκος.</string>
 </resources>

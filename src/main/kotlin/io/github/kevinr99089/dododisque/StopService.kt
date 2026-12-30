@@ -56,7 +56,9 @@ class StopService : Service() {
         ShutdownSession.start(
             manager = usb,
             device = device,
-            isMounted = { mountedUsbVolumes().isNotEmpty() },
+            force = intent.action == ACTION_FORCE,
+            isMounted = { isUsbStorageMounted() },
+            savePendingFiles = PendingFiles::save,
             onChange = { handler.post { sync() } },
         )
         goForeground(device)
@@ -93,10 +95,14 @@ class StopService : Service() {
     companion object {
         private const val NONE = -1
         private const val ACTION_CANCEL = "io.github.kevinr99089.dododisque.CANCEL"
+        private const val ACTION_FORCE = "io.github.kevinr99089.dododisque.FORCE"
         private const val EXTRA_DEVICE = "device"
 
         fun intent(context: Context, device: UsbDevice): Intent =
             Intent(context, StopService::class.java).putExtra(EXTRA_DEVICE, device)
+
+        fun forceIntent(context: Context, device: UsbDevice): Intent =
+            intent(context, device).setAction(ACTION_FORCE)
 
         fun cancelIntent(context: Context, device: UsbDevice): Intent =
             intent(context, device).setAction(ACTION_CANCEL)

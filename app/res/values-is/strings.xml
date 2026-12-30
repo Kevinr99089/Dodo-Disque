@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Diskurinn gat ekki tæmt skyndiminnið og mótorinn er því enn í gangi. Reyndu aftur áður en þú tekur hann úr sambandi.\n\nNánar: %1$s</string>
     <string name="retry">Reyna aftur</string>
     <string name="notifications_needed">Dodo Disque virkar aðeins í gegnum tilkynninguna sína: leyfa þarf hana.</string>
+    <string name="waiting_hint">Er allt fast? Ef engin afritun er í gangi skaltu ýta á „%1$s“.</string>
+    <string name="force">Þvinga</string>
+    <string name="ready">Dodo Disque er tilbúið. Tilkynningin birtist þegar diskur er tengdur.</string>
 </resources>

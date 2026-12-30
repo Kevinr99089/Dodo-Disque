@@ -23,4 +23,7 @@
     <string name="flush_failed_text">डिस्क अपना कैश खाली नहीं कर पाई, इसलिए मोटर चल रही है। निकालने से पहले फिर से कोशिश करें।\n\nविवरण: %1$s</string>
     <string name="retry">फिर से कोशिश करें</string>
     <string name="notifications_needed">Dodo Disque केवल अपनी सूचना के ज़रिए काम करता है: इसकी अनुमति देनी होगी।</string>
+    <string name="waiting_hint">अटक गया? अगर कोई कॉपी नहीं चल रही है, तो “%1$s” पर टैप करें।</string>
+    <string name="force">ज़बरदस्ती बंद करें</string>
+    <string name="ready">Dodo Disque तैयार है। डिस्क लगाने पर इसकी सूचना दिखाई देगी।</string>
 </resources>

@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Дискът не успя да изпразни кеша си, затова моторът продължава да работи. Опитайте отново, преди да го извадите.\n\nПодробности: %1$s</string>
     <string name="retry">Нов опит</string>
     <string name="notifications_needed">Dodo Disque работи само чрез известието си: то трябва да бъде разрешено.</string>
+    <string name="waiting_hint">Нищо не се случва? Ако не се копират файлове, докоснете „%1$s“.</string>
+    <string name="force">Принудително</string>
+    <string name="ready">Dodo Disque е готов. Известието ще се появи, когато се свърже диск.</string>
 </resources>

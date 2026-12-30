@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Dysk nie zdołał opróżnić pamięci podręcznej, więc silnik nadal pracuje. Spróbuj ponownie przed odłączeniem.\n\nSzczegóły: %1$s</string>
     <string name="retry">Spróbuj ponownie</string>
     <string name="notifications_needed">Dodo Disque działa tylko przez powiadomienie: trzeba na nie zezwolić.</string>
+    <string name="waiting_hint">Nic się nie dzieje? Jeśli nie trwa kopiowanie, naciśnij „%1$s”.</string>
+    <string name="force">Wymuś</string>
+    <string name="ready">Dodo Disque jest gotowy. Powiadomienie pojawi się po podłączeniu dysku.</string>
 </resources>

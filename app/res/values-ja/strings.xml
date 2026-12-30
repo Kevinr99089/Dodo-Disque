@@ -23,4 +23,7 @@
     <string name="flush_failed_text">ディスクがキャッシュを書き出せなかったため、モーターは動いたままです。取り外す前にもう一度お試しください。\n\n詳細: %1$s</string>
     <string name="retry">再試行</string>
     <string name="notifications_needed">Dodo Disque は通知からのみ操作できます。通知を許可してください。</string>
+    <string name="waiting_hint">進まない場合は、コピー中でないことを確認して「%1$s」をタップしてください。</string>
+    <string name="force">強制停止</string>
+    <string name="ready">Dodo Disque の準備ができました。ディスクを接続すると通知が表示されます。</string>
 </resources>

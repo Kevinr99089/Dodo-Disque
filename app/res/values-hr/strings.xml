@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Disk nije uspio isprazniti predmemoriju pa motor i dalje radi. Pokušajte ponovno prije isključivanja.\n\nPojedinosti: %1$s</string>
     <string name="retry">Pokušaj ponovno</string>
     <string name="notifications_needed">Dodo Disque radi samo putem svoje obavijesti: treba je dopustiti.</string>
+    <string name="waiting_hint">Zapelo je? Ako kopiranje nije u tijeku, dodirnite „%1$s”.</string>
+    <string name="force">Prisili</string>
+    <string name="ready">Dodo Disque je spreman. Obavijest će se pojaviti kad se priključi disk.</string>
 </resources>

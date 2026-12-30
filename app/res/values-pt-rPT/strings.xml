@@ -23,4 +23,7 @@
     <string name="flush_failed_text">O disco não conseguiu esvaziar a cache, por isso o motor continua ligado. Tentar novamente antes de o retirar.\n\nDetalhe: %1$s</string>
     <string name="retry">Tentar novamente</string>
     <string name="notifications_needed">O Dodo Disque só funciona através da notificação: é preciso permiti-la.</string>
+    <string name="waiting_hint">Está bloqueado? Se não houver nenhuma cópia em curso, tocar em «%1$s».</string>
+    <string name="force">Forçar</string>
+    <string name="ready">O Dodo Disque está pronto. A notificação aparecerá quando um disco for ligado.</string>
 </resources>

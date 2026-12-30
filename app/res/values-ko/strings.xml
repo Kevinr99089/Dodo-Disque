@@ -23,4 +23,7 @@
     <string name="flush_failed_text">디스크가 캐시를 비우지 못해 모터가 계속 작동 중입니다. 분리하기 전에 다시 시도하세요.\n\n세부정보: %1$s</string>
     <string name="retry">다시 시도</string>
     <string name="notifications_needed">Dodo Disque는 알림으로만 작동하므로 알림을 허용해야 합니다.</string>
+    <string name="waiting_hint">멈춰 있나요? 복사 중인 파일이 없다면 ‘%1$s’를 누르세요.</string>
+    <string name="force">강제 종료</string>
+    <string name="ready">Dodo Disque가 준비되었습니다. 디스크를 연결하면 알림이 표시됩니다.</string>
 </resources>

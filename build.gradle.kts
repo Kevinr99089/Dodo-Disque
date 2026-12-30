@@ -10,8 +10,8 @@ val r8: Configuration by configurations.creating
 val androidJar: Configuration by configurations.creating { isTransitive = false }
 val testAars: Configuration by configurations.creating { isTransitive = false }
 
-val appVersionCode = "4"
-val appVersionName = "2.1"
+val appVersionCode = "7"
+val appVersionName = "2.2"
 val hostOs = System.getProperty("os.name").lowercase()
 val aaptPlatform = if ("win" in hostOs) "windows" else if ("mac" in hostOs) "osx" else "linux"
 val aaptName = if (aaptPlatform == "windows") "aapt2.exe" else "aapt2"

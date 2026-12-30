@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Discul nu și-a putut goli memoria cache, așa că motorul a rămas pornit. Încercați din nou înainte de deconectare.\n\nDetaliu: %1$s</string>
     <string name="retry">Încearcă din nou</string>
     <string name="notifications_needed">Dodo Disque funcționează doar prin notificarea sa: aceasta trebuie permisă.</string>
+    <string name="waiting_hint">S-a blocat? Dacă nu este nicio copiere în curs, atingeți „%1$s”.</string>
+    <string name="force">Forțează</string>
+    <string name="ready">Dodo Disque este gata. Notificarea va apărea când este conectat un disc.</string>
 </resources>

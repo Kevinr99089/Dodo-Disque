@@ -23,4 +23,7 @@
     <string name="flush_failed_text">De schijf kon zijn cache niet legen, daarom draait de motor nog. Probeer het opnieuw vóór het loskoppelen.\n\nDetail: %1$s</string>
     <string name="retry">Opnieuw proberen</string>
     <string name="notifications_needed">Dodo Disque werkt alleen via zijn melding: die moet worden toegestaan.</string>
+    <string name="waiting_hint">Loopt het vast? Tik op ‘%1$s’ als er niets wordt gekopieerd.</string>
+    <string name="force">Forceren</string>
+    <string name="ready">Dodo Disque is klaar. De melding verschijnt zodra een schijf wordt aangesloten.</string>
 </resources>

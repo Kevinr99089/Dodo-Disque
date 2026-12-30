@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Disken kunne ikke tømme sin cache, så motoren kører stadig. Prøv igen, før den tages ud.\n\nDetalje: %1$s</string>
     <string name="retry">Prøv igen</string>
     <string name="notifications_needed">Dodo Disque virker kun via sin notifikation: Den skal tillades.</string>
+    <string name="waiting_hint">Sidder det fast? Hvis der ikke kopieres noget, så tryk på “%1$s”.</string>
+    <string name="force">Gennemtving</string>
+    <string name="ready">Dodo Disque er klar. Notifikationen vises, når en disk tilsluttes.</string>
 </resources>

@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Diskoak ezin izan du cachea hustu, eta motorra martxan dago oraindik. Saiatu berriro deskonektatu aurretik.\n\nXehetasuna: %1$s</string>
     <string name="retry">Saiatu berriro</string>
     <string name="notifications_needed">Dodo Disque jakinarazpenaren bidez bakarrik dabil: baimendu egin behar da.</string>
+    <string name="waiting_hint">Blokeatuta dago? Kopiarik egiten ari ez bada, sakatu «%1$s».</string>
+    <string name="force">Behartu</string>
+    <string name="ready">Dodo Disque prest dago. Jakinarazpena disko bat konektatzean agertuko da.</string>
 </resources>

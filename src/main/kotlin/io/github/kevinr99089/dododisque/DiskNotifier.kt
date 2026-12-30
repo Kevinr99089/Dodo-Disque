@@ -38,8 +38,13 @@ class DiskNotifier(private val context: Context) {
                 .text(context.getString(R.string.plugged_title, device.displayName), R.string.plugged_text)
                 .button(R.string.eject, stop(device))
             Progress.Waiting -> builder
-                .text(context.getString(R.string.waiting_title), R.string.waiting_text)
+                .text(
+                    context.getString(R.string.waiting_title),
+                    context.getString(R.string.waiting_text) + "\n\n" +
+                        context.getString(R.string.waiting_hint, context.getString(R.string.force)),
+                )
                 .storageButton(device)
+                .button(R.string.force, force(device))
                 .button(R.string.cancel, cancel(device))
             is Progress.Working -> builder
                 .text(
@@ -63,10 +68,11 @@ class DiskNotifier(private val context: Context) {
         return builder.build()
     }
 
-    private fun Notification.Builder.text(title: String, body: Int, vararg values: Any): Notification.Builder {
-        val content = context.getString(body, *values)
-        return setContentTitle(title).setContentText(content).setStyle(Notification.BigTextStyle().bigText(content))
-    }
+    private fun Notification.Builder.text(title: String, body: Int, vararg values: Any) =
+        text(title, context.getString(body, *values))
+
+    private fun Notification.Builder.text(title: String, content: String) =
+        setContentTitle(title).setContentText(content).setStyle(Notification.BigTextStyle().bigText(content))
 
     private fun Notification.Builder.button(label: Int, intent: PendingIntent) = button(context.getString(label), intent)
 
@@ -87,6 +93,9 @@ class DiskNotifier(private val context: Context) {
     } else {
         PendingIntent.getActivity(context, device.deviceId, AccessActivity.intent(context, device), FLAGS)
     }
+
+    private fun force(device: UsbDevice) =
+        PendingIntent.getForegroundService(context, device.deviceId, StopService.forceIntent(context, device), FLAGS)
 
     private fun cancel(device: UsbDevice) =
         PendingIntent.getService(context, device.deviceId, StopService.cancelIntent(context, device), FLAGS)

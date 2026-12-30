@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Diski haikuweza kumwaga akiba yake, kwa hivyo mota bado inafanya kazi. Jaribu tena kabla ya kuichomoa.\n\nMaelezo: %1$s</string>
     <string name="retry">Jaribu tena</string>
     <string name="notifications_needed">Dodo Disque hufanya kazi kupitia arifa yake pekee: lazima iruhusiwe.</string>
+    <string name="waiting_hint">Imekwama? Ikiwa hakuna kinachonakiliwa, gusa “%1$s”.</string>
+    <string name="force">Lazimisha</string>
+    <string name="ready">Dodo Disque iko tayari. Arifa yake itaonekana diski ikiunganishwa.</string>
 </resources>

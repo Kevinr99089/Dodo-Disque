@@ -24,4 +24,7 @@
     <string name="flush_failed_text">The disk could not write out its cache, so the motor was left running. Try again before unplugging it.\n\nDetail: %1$s</string>
     <string name="retry">Try again</string>
     <string name="notifications_needed">Dodo Disque only works through its notification: it must be allowed.</string>
+    <string name="waiting_hint">Stuck? If no copy is in progress, tap “%1$s”.</string>
+    <string name="force">Force</string>
+    <string name="ready">Dodo Disque is ready. Its notification will appear when a disk is plugged in.</string>
 </resources>

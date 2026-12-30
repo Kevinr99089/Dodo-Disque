@@ -28,7 +28,20 @@ class FlowTest {
     private val service get() = controller.get()
     private var starts = 0
 
+    private fun systemVolumes(vararg volumes: android.os.storage.VolumeInfo) {
+        val storage = mock(android.os.storage.StorageManager::class.java)
+        `when`(storage.getVolumes()).thenReturn(volumes.toList()); `when`(storage.storageVolumes).thenReturn(listOf(volume))
+        shadowOf(app).setSystemService(Context.STORAGE_SERVICE, storage)
+        shadowOf(service.application).setSystemService(Context.STORAGE_SERVICE, storage)
+    }
+    private fun systemVolume(diskFlag: Int, mountState: Int) = android.os.storage.VolumeInfo(
+        "public:8,1", android.os.storage.VolumeInfo.TYPE_PUBLIC, android.os.storage.DiskInfo("disk:8,0", diskFlag), null,
+    ).apply { state = mountState }
+    private val sd = android.os.storage.DiskInfo.FLAG_SD
+    private val usbFlag = android.os.storage.DiskInfo.FLAG_USB
+
     @Before fun setUp() {
+        PendingFiles.command = "/bin/sync"
         `when`(usb.deviceList).thenAnswer { HashMap(plugged) }
         shadowOf(app).setSystemService(Context.USB_SERVICE, usb)
         `when`(volume.isRemovable).thenReturn(true); `when`(volume.state).thenReturn("mounted")
@@ -82,8 +95,8 @@ class FlowTest {
         broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED)
         assertEquals("Seagate Expansion 7 branché", title(7)); assertEquals(listOf("Éjecter le disque"), buttons(7)); assertNull(note(7).contentIntent)
         press(7, 0)
-        assertEquals("En attente du démontage", title(7)); assertEquals(listOf("Ouvrir le stockage", "Annuler"), buttons(7)); assertTrue(fake.log.isEmpty())
-        press(7, 1); idle()
+        assertEquals("En attente du démontage", title(7)); assertEquals(listOf("Ouvrir le stockage", "Forcer", "Annuler"), buttons(7)); assertTrue(fake.log.isEmpty())
+        press(7, 2); idle()
         assertEquals("Seagate Expansion 7 branché", title(7)); assertTrue(fake.log.isEmpty())
         press(7, 0); `when`(volume.state).thenReturn("unmounted"); idle(1500)
         assertEquals("Il dort", title(7)); assertTrue(buttons(7).isEmpty())
@@ -147,7 +160,7 @@ class FlowTest {
         packages.addIntentFilterForActivity(main, android.content.IntentFilter(Intent.ACTION_MAIN).apply { addCategory(Intent.CATEGORY_LAUNCHER) })
         val d = device(51, 0x50); plugged["a"] = d; connect(d, FakeDisk())
         broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(51, 0)
-        assertEquals(listOf("Ouvrir Mes fichiers", "Annuler"), buttons(51)); press(51, 1)
+        assertEquals(listOf("Ouvrir Mes fichiers", "Forcer", "Annuler"), buttons(51)); press(51, 2)
     }
 
     @Test fun everyLanguageIsComplete() {
@@ -165,5 +178,64 @@ class FlowTest {
             assertEquals(tag, local.getString(R.string.eject), n.actions[0].title)
         }
         println("LANGUAGES " + locales.size)
+    }
+
+    @Test fun mountedSdCardDoesNotBlock() {
+        systemVolumes(systemVolume(sd, 2), systemVolume(usbFlag, 0))
+        val d = device(71, 0x50); plugged["a"] = d; val fake = FakeDisk(); connect(d, fake)
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(71, 0); idle()
+        assertEquals("Il dort", title(71)); assertTrue(fake.log.contains("0:1B"))
+    }
+
+    @Test fun mountedUsbDiskStillWaits() {
+        systemVolumes(systemVolume(sd, 2), systemVolume(usbFlag, 2))
+        val d = device(72, 0x50); plugged["a"] = d; val fake = FakeDisk(); connect(d, fake)
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(72, 0); idle()
+        assertEquals("En attente du démontage", title(72)); assertTrue(fake.log.isEmpty())
+        press(72, 2)
+    }
+
+    @Test fun forceSavesFilesThenStopsAndKeepsControl() {
+        val d = device(73, 0x50); plugged["a"] = d; val fake = FakeDisk(); val c = connect(d, fake)
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(73, 0)
+        assertTrue(note(73).extras.getCharSequence("android.bigText").toString().contains("« Forcer »"))
+        press(73, 1); idle(2000)
+        assertEquals("Il dort", title(73)); assertEquals(listOf("0:00", "0:35", "0:1B"), fake.log); verify(c, never()).close()
+        plugged.clear(); broadcast(UsbManager.ACTION_USB_DEVICE_DETACHED); verify(c).close()
+    }
+
+    @Test fun forceStopsNothingWhenFilesCannotBeSaved() {
+        PendingFiles.command = "/bin/false"
+        val d = device(74, 0x50); plugged["a"] = d; val fake = FakeDisk(); connect(d, fake)
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(74, 0); press(74, 1); idle(1000)
+        assertEquals("Raté", title(74)); assertTrue(fake.log.isEmpty())
+        press(74, 0); assertEquals("En attente du démontage", title(74)); press(74, 2)
+    }
+
+    @Test fun canBeOpenedOnceWithoutHavingAnIcon() {
+        assertEquals("SetupActivity", app.packageManager.getLaunchIntentForPackage(app.packageName)!!.component!!.shortClassName.trimStart('.'))
+        val icons = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER).setPackage(app.packageName)
+        assertTrue(app.packageManager.queryIntentActivities(icons, 0).isEmpty())
+    }
+
+    @Test fun setupScreenAsksThenAnnouncesTheDiskAlreadyPlugged() {
+        plugged["a"] = device(81, 0x50)
+        val setup = Robolectric.buildActivity(SetupActivity::class.java).create().get()
+        assertFalse(setup.isFinishing); assertNull(note(81))
+        shadowOf(app).grantPermissions(android.Manifest.permission.POST_NOTIFICATIONS)
+        setup.onRequestPermissionsResult(0, arrayOf(), intArrayOf())
+        assertTrue(setup.isFinishing); assertEquals("Seagate Expansion 81 branché", title(81))
+        plugged.clear(); assertTrue(Robolectric.buildActivity(SetupActivity::class.java).create().get().isFinishing)
+        assertTrue(org.robolectric.shadows.ShadowToast.getTextOfLatestToast().startsWith("Dodo Disque est prêt"))
+    }
+
+    @Test fun diskTakenByAnotherAppStillGetsANotification() {
+        `when`(volume.state).thenReturn("unmounted")
+        val d = device(91, 0x50); plugged["a"] = d
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED)
+        assertEquals("Seagate Expansion 91 branché", title(91)); assertTrue(shadowOf(note(91).actions[0].actionIntent).isActivityIntent)
+        val c = connect(d, FakeDisk()); `when`(c.claimInterface(any(), eq(true))).thenReturn(false)
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(91, 0)
+        assertEquals("Raté", title(91)); assertTrue(note(91).extras.getCharSequence("android.bigText").toString().contains("another app"))
     }
 }

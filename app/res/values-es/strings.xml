@@ -23,4 +23,7 @@
     <string name="flush_failed_text">El disco no ha podido vaciar su caché, así que el motor sigue en marcha. Reintentar antes de desconectarlo.\n\nDetalle: %1$s</string>
     <string name="retry">Reintentar</string>
     <string name="notifications_needed">Dodo Disque solo funciona mediante su notificación: hay que permitirla.</string>
+    <string name="waiting_hint">¿Se ha bloqueado? Si no hay ninguna copia en curso, tocar «%1$s».</string>
+    <string name="force">Forzar</string>
+    <string name="ready">Dodo Disque está listo. Su notificación aparecerá al conectar un disco.</string>
 </resources>

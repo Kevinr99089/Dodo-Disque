@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Ổ đĩa không xả được bộ nhớ đệm nên động cơ vẫn đang chạy. Hãy thử lại trước khi rút.\n\nChi tiết: %1$s</string>
     <string name="retry">Thử lại</string>
     <string name="notifications_needed">Dodo Disque chỉ hoạt động qua thông báo: cần cho phép thông báo.</string>
+    <string name="waiting_hint">Bị kẹt? Nếu không có tệp nào đang được sao chép, hãy nhấn “%1$s”.</string>
+    <string name="force">Buộc tắt</string>
+    <string name="ready">Dodo Disque đã sẵn sàng. Thông báo sẽ xuất hiện khi có ổ đĩa được kết nối.</string>
 </resources>

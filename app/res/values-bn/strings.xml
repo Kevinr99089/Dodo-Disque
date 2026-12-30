@@ -23,4 +23,7 @@
     <string name="flush_failed_text">ডিস্ক তার ক্যাশ খালি করতে পারেনি, তাই মোটর চলছে। খোলার আগে আবার চেষ্টা করুন।\n\nবিস্তারিত: %1$s</string>
     <string name="retry">আবার চেষ্টা করুন</string>
     <string name="notifications_needed">Dodo Disque শুধু তার বিজ্ঞপ্তির মাধ্যমে কাজ করে: এটির অনুমতি দিতে হবে।</string>
+    <string name="waiting_hint">আটকে গেছে? কোনো কপি না চললে “%1$s” বোতামে ট্যাপ করুন।</string>
+    <string name="force">জোর করে বন্ধ</string>
+    <string name="ready">Dodo Disque প্রস্তুত। ডিস্ক লাগালে এর বিজ্ঞপ্তি দেখা যাবে।</string>
 </resources>

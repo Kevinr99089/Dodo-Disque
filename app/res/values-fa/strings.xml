@@ -23,4 +23,7 @@
     <string name="flush_failed_text">دیسک نتوانست حافظهٔ نهان خود را تخلیه کند، بنابراین موتور هنوز روشن است. پیش از جدا کردن دوباره امتحان کنید.\n\nجزئیات: %1$s</string>
     <string name="retry">تلاش دوباره</string>
     <string name="notifications_needed">Dodo Disque فقط از طریق اعلان خود کار می‌کند: باید به آن اجازه دهید.</string>
+    <string name="waiting_hint">گیر کرده است؟ اگر هیچ کپی‌ای در جریان نیست، «%1$s» را لمس کنید.</string>
+    <string name="force">اجبار</string>
+    <string name="ready">Dodo Disque آماده است. اعلان آن هنگام اتصال دیسک نمایش داده می‌شود.</string>
 </resources>

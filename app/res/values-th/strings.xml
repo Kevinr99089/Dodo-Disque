@@ -23,4 +23,7 @@
     <string name="flush_failed_text">ดิสก์ล้างแคชไม่สำเร็จ มอเตอร์จึงยังทำงานอยู่ ลองอีกครั้งก่อนถอดออก\n\nรายละเอียด: %1$s</string>
     <string name="retry">ลองอีกครั้ง</string>
     <string name="notifications_needed">Dodo Disque ทำงานผ่านการแจ้งเตือนเท่านั้น จึงต้องอนุญาตการแจ้งเตือน</string>
+    <string name="waiting_hint">ค้างอยู่ใช่ไหม หากไม่มีการคัดลอกไฟล์อยู่ ให้แตะ “%1$s”</string>
+    <string name="force">บังคับปิด</string>
+    <string name="ready">Dodo Disque พร้อมแล้ว การแจ้งเตือนจะปรากฏเมื่อเชื่อมต่อดิสก์</string>
 </resources>

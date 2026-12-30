@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Ketas ei suutnud vahemälu tühjendada, seega mootor töötab edasi. Proovi enne lahtiühendamist uuesti.\n\nÜksikasjad: %1$s</string>
     <string name="retry">Proovi uuesti</string>
     <string name="notifications_needed">Dodo Disque töötab ainult oma teavituse kaudu: see tuleb lubada.</string>
+    <string name="waiting_hint">Kas jäi kinni? Kui midagi ei kopeerita, puuduta „%1$s“.</string>
+    <string name="force">Sunni</string>
+    <string name="ready">Dodo Disque on valmis. Teavitus ilmub, kui ketas ühendatakse.</string>
 </resources>

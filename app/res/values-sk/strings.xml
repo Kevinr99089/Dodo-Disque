@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Disk nedokázal vyprázdniť vyrovnávaciu pamäť, preto motor zostal v chode. Skôr než ho vytiahnete, skúste to znova.\n\nPodrobnosti: %1$s</string>
     <string name="retry">Skúsiť znova</string>
     <string name="notifications_needed">Dodo Disque funguje iba cez svoje upozornenie: treba ho povoliť.</string>
+    <string name="waiting_hint">Nič sa nedeje? Ak neprebieha kopírovanie, ťuknite na „%1$s“.</string>
+    <string name="force">Vynútiť</string>
+    <string name="ready">Dodo Disque je pripravený. Upozornenie sa zobrazí po pripojení disku.</string>
 </resources>

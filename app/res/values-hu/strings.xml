@@ -23,4 +23,7 @@
     <string name="flush_failed_text">A lemez nem tudta kiüríteni a gyorsítótárát, ezért a motor tovább jár. Kihúzás előtt próbálja újra.\n\nRészletek: %1$s</string>
     <string name="retry">Újra</string>
     <string name="notifications_needed">A Dodo Disque csak az értesítésén keresztül működik: engedélyezni kell.</string>
+    <string name="waiting_hint">Elakadt? Ha nincs folyamatban másolás, koppintson erre: „%1$s”.</string>
+    <string name="force">Kényszerítés</string>
+    <string name="ready">A Dodo Disque készen áll. Az értesítés lemez csatlakoztatásakor jelenik meg.</string>
 </resources>

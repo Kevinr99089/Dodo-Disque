@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Disk nedokázal vyprázdnit mezipaměť, motor proto zůstal v chodu. Než jej vytáhnete, zkuste to znovu.\n\nPodrobnosti: %1$s</string>
     <string name="retry">Zkusit znovu</string>
     <string name="notifications_needed">Dodo Disque funguje jen přes své oznámení: je nutné je povolit.</string>
+    <string name="waiting_hint">Nic se neděje? Pokud neprobíhá kopírování, klepněte na „%1$s“.</string>
+    <string name="force">Vynutit</string>
+    <string name="ready">Dodo Disque je připraven. Oznámení se zobrazí po připojení disku.</string>
 </resources>

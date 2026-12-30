@@ -23,4 +23,7 @@
     <string name="flush_failed_text">磁盘未能清空缓存，因此电机仍在运转。请先重试，再拔出磁盘。\n\n详情：%1$s</string>
     <string name="retry">重试</string>
     <string name="notifications_needed">Dodo Disque 只能通过通知使用，请允许通知。</string>
+    <string name="waiting_hint">卡住了？如果没有正在进行的复制，请点按“%1$s”。</string>
+    <string name="force">强制关闭</string>
+    <string name="ready">Dodo Disque 已准备就绪。连接磁盘后会显示通知。</string>
 </resources>

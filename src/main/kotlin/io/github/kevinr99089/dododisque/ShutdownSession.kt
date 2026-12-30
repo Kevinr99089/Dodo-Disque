@@ -3,6 +3,7 @@ package io.github.kevinr99089.dododisque
 import android.hardware.usb.UsbDevice
 import android.hardware.usb.UsbManager
 import android.os.SystemClock
+import java.io.IOException
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
 
@@ -18,11 +19,14 @@ sealed interface Progress {
 object ShutdownSession {
     private const val POLL_MS = 300L
     private const val WAIT_LIMIT_MS = 5 * 60_000L
+    private const val SAVE_MOUNTED_SECONDS = 60L
+    private const val SAVE_UNMOUNTED_SECONDS = 5L
 
     private val workers = Executors.newCachedThreadPool()
     private val progress = ConcurrentHashMap<Int, Progress>()
     private val held = ConcurrentHashMap<Int, UsbDiskPipe>()
     private val cancelled = ConcurrentHashMap.newKeySet<Int>()
+    private val forced = ConcurrentHashMap.newKeySet<Int>()
 
     fun of(device: UsbDevice): Progress? = progress[device.deviceId]
 
@@ -38,10 +42,21 @@ object ShutdownSession {
         if (progress[deviceId] is Progress.Waiting) cancelled += deviceId
     }
 
-    fun start(manager: UsbManager, device: UsbDevice, isMounted: () -> Boolean, onChange: () -> Unit) {
+    fun start(
+        manager: UsbManager,
+        device: UsbDevice,
+        force: Boolean,
+        isMounted: () -> Boolean,
+        savePendingFiles: (timeoutSeconds: Long) -> Boolean,
+        onChange: () -> Unit,
+    ) {
         val id = device.deviceId
         synchronized(this) {
-            if (owns(device)) return
+            if (owns(device)) {
+                if (force && of(device) is Progress.Waiting) forced += id
+                return
+            }
+            if (force) forced += id else forced -= id
             cancelled -= id
             progress[id] = Progress.Waiting
         }
@@ -53,6 +68,9 @@ object ShutdownSession {
             try {
                 if (waitForUnmount(manager, id, isMounted)) {
                     publish(Progress.Working(Step.FLUSHING))
+                    val mounted = isMounted()
+                    val saved = savePendingFiles(if (mounted) SAVE_MOUNTED_SECONDS else SAVE_UNMOUNTED_SECONDS)
+                    if (mounted && !saved) throw IOException("Android is still writing files")
                     publish(Progress.Finished(shutDown(manager, device) { publish(Progress.Working(it)) }))
                 } else {
                     publish(null)
@@ -77,10 +95,11 @@ object ShutdownSession {
     }
 
     private fun waitForUnmount(manager: UsbManager, id: Int, isMounted: () -> Boolean): Boolean {
-        if (!isMounted()) return true
+        if (id in forced || !isMounted()) return true
         val deadline = SystemClock.elapsedRealtime() + WAIT_LIMIT_MS
         while (SystemClock.elapsedRealtime() < deadline) {
             if (id in cancelled || manager.deviceList.values.none { it.deviceId == id }) return false
+            if (id in forced) return true
             val mounted = isMounted()
             Thread.sleep(POLL_MS)
             if (!mounted) return true

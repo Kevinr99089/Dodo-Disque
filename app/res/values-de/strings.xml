@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Das Laufwerk konnte seinen Cache nicht leeren, deshalb läuft der Motor weiter. Vor dem Abziehen erneut versuchen.\n\nDetail: %1$s</string>
     <string name="retry">Erneut versuchen</string>
     <string name="notifications_needed">Dodo Disque funktioniert nur über seine Benachrichtigung: Sie muss erlaubt sein.</string>
+    <string name="waiting_hint">Geht es nicht weiter? Wenn kein Kopiervorgang läuft, auf „%1$s“ tippen.</string>
+    <string name="force">Erzwingen</string>
+    <string name="ready">Dodo Disque ist bereit. Die Benachrichtigung erscheint, sobald ein Laufwerk angeschlossen wird.</string>
 </resources>

@@ -23,4 +23,7 @@
     <string name="flush_failed_text">Il disco non è riuscito a svuotare la cache, quindi il motore è rimasto acceso. Riprovare prima di scollegarlo.\n\nDettaglio: %1$s</string>
     <string name="retry">Riprova</string>
     <string name="notifications_needed">Dodo Disque funziona solo tramite la sua notifica: bisogna consentirla.</string>
+    <string name="waiting_hint">È bloccato? Se non ci sono copie in corso, toccare «%1$s».</string>
+    <string name="force">Forza</string>
+    <string name="ready">Dodo Disque è pronto. La notifica comparirà quando si collega un disco.</string>
 </resources>

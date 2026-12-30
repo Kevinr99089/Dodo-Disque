@@ -23,4 +23,7 @@
     <string name="flush_failed_text">הכונן לא הצליח לרוקן את המטמון, ולכן המנוע עדיין פועל. יש לנסות שוב לפני הניתוק.\n\nפרטים: %1$s</string>
     <string name="retry">ניסיון נוסף</string>
     <string name="notifications_needed">Dodo Disque פועל רק דרך ההתראה שלו: יש לאשר אותה.</string>
+    <string name="waiting_hint">זה נתקע? אם אין העתקה פעילה, יש להקיש על „%1$s”.</string>
+    <string name="force">כפייה</string>
+    <string name="ready">Dodo Disque מוכן. ההתראה תופיע כשיחובר כונן.</string>
 </resources>

@@ -9,6 +9,7 @@ import android.hardware.usb.UsbInterface
 import android.hardware.usb.UsbManager
 import android.os.Environment
 import android.os.storage.StorageManager
+import android.os.storage.VolumeInfo
 
 private const val PROTOCOL_BULK_ONLY = 0x50
 
@@ -29,10 +30,30 @@ val UsbDevice.displayName: String
 fun UsbManager.storageDevices(): List<UsbDevice> =
     deviceList.values.filter { it.isStorage }.sortedBy { it.deviceId }
 
-fun Context.mountedUsbVolumes(): List<String> =
-    getSystemService(StorageManager::class.java).storageVolumes
-        .filter { it.isRemovable && !it.isPrimary && it.state in BUSY_STATES }
-        .map { it.getDescription(this) }
+fun Context.isUsbStorageMounted(): Boolean {
+    val storage = getSystemService(StorageManager::class.java)
+    return try {
+        storage.getVolumes().any { volume ->
+            val disk = volume.getDisk()
+            disk != null && !disk.isSd() && volume.getState() in BUSY_VOLUME_STATES
+        }
+    } catch (_: LinkageError) {
+        storage.hasMountedRemovable()
+    } catch (_: RuntimeException) {
+        storage.hasMountedRemovable()
+    }
+}
+
+private fun StorageManager.hasMountedRemovable() =
+    storageVolumes.any { it.isRemovable && !it.isPrimary && it.state in BUSY_STATES }
+
+private val BUSY_VOLUME_STATES = setOf(
+    VolumeInfo.STATE_CHECKING,
+    VolumeInfo.STATE_MOUNTED,
+    VolumeInfo.STATE_MOUNTED_READ_ONLY,
+    VolumeInfo.STATE_FORMATTING,
+    VolumeInfo.STATE_EJECTING,
+)
 
 private val BUSY_STATES = setOf(
     Environment.MEDIA_MOUNTED,
@@ -101,7 +122,7 @@ class UsbDiskPipe private constructor(
             val connection = manager.openDevice(device) ?: throw TransportException("cannot open USB device")
             if (!connection.claimInterface(target, true)) {
                 connection.close()
-                throw TransportException("USB interface is busy")
+                throw TransportException("another app is using the disk")
             }
             val hasAlternates = device.interfaces.count { it.id == target.id } > 1
             if (hasAlternates && !connection.setInterface(target)) {
