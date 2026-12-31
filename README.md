@@ -220,10 +220,17 @@ Dodo Disque は、Android スマートフォンから取り外す前に USB ハ�
 
 </details>
 
+## Translations
+
+The app supports 46 languages and follows the phone's language:
+
+Arabic, Basque, Bengali, Bulgarian, Catalan, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, English, Estonian, Filipino, Finnish, French, Galician, German, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian, Malay, Norwegian, Persian, Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swahili, Swedish, Thai, Turkish, Ukrainian, Urdu, Vietnamese.
+
+The translations were made with AI and have not been reviewed by native speakers. Corrections are welcome: each language has its own file, `app/res/values-<language>/strings.xml`.
+
 ## For developers
 
 - **Build**: with Java 21, run `./gradlew apk test`. The APK is created in `build/apk/`, signed with a temporary key.
-- **Translations**: made with AI, not reviewed by native speakers. Corrections are welcome in `app/res/values-<language>/strings.xml`.
 - **Network permission**: Android requires a permission from a fixed list to keep the disk off in the background, so the app declares `CHANGE_NETWORK_STATE`. It never touches the network.
 
 ## License
