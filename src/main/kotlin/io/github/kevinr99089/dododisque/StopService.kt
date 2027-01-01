@@ -12,6 +12,7 @@ import android.os.Build
 import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
+import android.widget.Toast
 
 class StopService : Service() {
     private val handler = Handler(Looper.getMainLooper())
@@ -60,10 +61,20 @@ class StopService : Service() {
             isMounted = { isUsbStorageMounted() },
             savePendingFiles = PendingFiles::save,
             onChange = { handler.post { sync() } },
+            onResult = { handler.post { showResult(it) } },
         )
         goForeground(device)
         sync()
         return START_NOT_STICKY
+    }
+
+    private fun showResult(result: Progress) {
+        val message = when {
+            result !is Progress.Finished -> R.string.eject_failed
+            result.outcome == Outcome.NO_MEDIA -> R.string.no_media_title
+            else -> R.string.unplug_now
+        }
+        Toast.makeText(applicationContext, message, Toast.LENGTH_LONG).show()
     }
 
     private fun sync() {

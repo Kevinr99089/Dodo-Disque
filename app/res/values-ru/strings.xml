@@ -26,4 +26,6 @@
     <string name="waiting_hint">Ничего не происходит? Если файлы не копируются, нажмите «%1$s».</string>
     <string name="force">Принудительно</string>
     <string name="ready">Dodo Disque готов. Уведомление появится при подключении диска.</string>
+    <string name="unplug_now">Теперь диск можно отсоединить.</string>
+    <string name="eject_failed">Не удалось извлечь диск. Посмотрите уведомление.</string>
 </resources>

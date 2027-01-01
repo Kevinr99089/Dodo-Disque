@@ -26,4 +26,6 @@
     <string name="waiting_hint">Står det fast? Hvis ingen kopiering pågår, trykk på «%1$s».</string>
     <string name="force">Tving</string>
     <string name="ready">Dodo Disque er klar. Varselet vises når en disk kobles til.</string>
+    <string name="unplug_now">Du kan nå koble fra disken.</string>
+    <string name="eject_failed">Disken kunne ikke løses ut. Se varselet.</string>
 </resources>

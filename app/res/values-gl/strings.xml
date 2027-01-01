@@ -26,4 +26,6 @@
     <string name="waiting_hint">Quedou bloqueado? Se non hai ningunha copia en curso, toca «%1$s».</string>
     <string name="force">Forzar</string>
     <string name="ready">Dodo Disque está listo. A notificación aparecerá ao conectar un disco.</string>
+    <string name="unplug_now">Xa podes desconectar o disco.</string>
+    <string name="eject_failed">Non se puido expulsar o disco. Consulta a notificación.</string>
 </resources>

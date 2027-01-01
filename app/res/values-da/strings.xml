@@ -26,4 +26,6 @@
     <string name="waiting_hint">Sidder det fast? Hvis der ikke kopieres noget, så tryk på “%1$s”.</string>
     <string name="force">Gennemtving</string>
     <string name="ready">Dodo Disque er klar. Notifikationen vises, når en disk tilsluttes.</string>
+    <string name="unplug_now">Du kan nu tage disken ud.</string>
+    <string name="eject_failed">Disken kunne ikke skubbes ud. Se notifikationen.</string>
 </resources>

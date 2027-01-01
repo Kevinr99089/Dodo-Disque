@@ -26,4 +26,6 @@
     <string name="waiting_hint">Er allt fast? Ef engin afritun er í gangi skaltu ýta á „%1$s“.</string>
     <string name="force">Þvinga</string>
     <string name="ready">Dodo Disque er tilbúið. Tilkynningin birtist þegar diskur er tengdur.</string>
+    <string name="unplug_now">Nú má taka diskinn úr sambandi.</string>
+    <string name="eject_failed">Ekki tókst að taka diskinn út. Sjá tilkynninguna.</string>
 </resources>

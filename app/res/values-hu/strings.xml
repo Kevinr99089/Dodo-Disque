@@ -26,4 +26,6 @@
     <string name="waiting_hint">Elakadt? Ha nincs folyamatban másolás, koppintson erre: „%1$s”.</string>
     <string name="force">Kényszerítés</string>
     <string name="ready">A Dodo Disque készen áll. Az értesítés lemez csatlakoztatásakor jelenik meg.</string>
+    <string name="unplug_now">Most már kihúzhatja a lemezt.</string>
+    <string name="eject_failed">A lemezt nem sikerült kiadni. Lásd az értesítést.</string>
 </resources>

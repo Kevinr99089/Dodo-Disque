@@ -26,4 +26,6 @@
     <string name="waiting_hint">Har det fastnat? Om ingen kopiering pågår, tryck på ”%1$s”.</string>
     <string name="force">Tvinga</string>
     <string name="ready">Dodo Disque är redo. Aviseringen visas när en disk ansluts.</string>
+    <string name="unplug_now">Nu kan du koppla ur disken.</string>
+    <string name="eject_failed">Det gick inte att mata ut disken. Se aviseringen.</string>
 </resources>

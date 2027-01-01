@@ -26,4 +26,6 @@
     <string name="waiting_hint">Nic się nie dzieje? Jeśli nie trwa kopiowanie, naciśnij „%1$s”.</string>
     <string name="force">Wymuś</string>
     <string name="ready">Dodo Disque jest gotowy. Powiadomienie pojawi się po podłączeniu dysku.</string>
+    <string name="unplug_now">Możesz teraz odłączyć dysk.</string>
+    <string name="eject_failed">Nie udało się wysunąć dysku. Zobacz powiadomienie.</string>
 </resources>

@@ -26,4 +26,6 @@
     <string name="waiting_hint">Bị kẹt? Nếu không có tệp nào đang được sao chép, hãy nhấn “%1$s”.</string>
     <string name="force">Buộc tắt</string>
     <string name="ready">Dodo Disque đã sẵn sàng. Thông báo sẽ xuất hiện khi có ổ đĩa được kết nối.</string>
+    <string name="unplug_now">Bây giờ bạn có thể rút ổ đĩa.</string>
+    <string name="eject_failed">Không thể tháo ổ đĩa. Hãy xem thông báo.</string>
 </resources>

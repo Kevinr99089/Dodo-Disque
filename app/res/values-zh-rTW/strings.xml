@@ -26,4 +26,6 @@
     <string name="waiting_hint">卡住了嗎？如果沒有正在進行的複製，請點選「%1$s」。</string>
     <string name="force">強制關閉</string>
     <string name="ready">Dodo Disque 已準備就緒。連接磁碟後會顯示通知。</string>
+    <string name="unplug_now">現在可以拔除磁碟了。</string>
+    <string name="eject_failed">無法退出磁碟。請查看通知。</string>
 </resources>

@@ -26,4 +26,6 @@
     <string name="waiting_hint">Imekwama? Ikiwa hakuna kinachonakiliwa, gusa “%1$s”.</string>
     <string name="force">Lazimisha</string>
     <string name="ready">Dodo Disque iko tayari. Arifa yake itaonekana diski ikiunganishwa.</string>
+    <string name="unplug_now">Sasa unaweza kuchomoa diski.</string>
+    <string name="eject_failed">Diski haikuweza kuondolewa. Angalia arifa.</string>
 </resources>

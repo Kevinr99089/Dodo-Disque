@@ -26,4 +26,6 @@
     <string name="waiting_hint">ค้างอยู่ใช่ไหม หากไม่มีการคัดลอกไฟล์อยู่ ให้แตะ “%1$s”</string>
     <string name="force">บังคับปิด</string>
     <string name="ready">Dodo Disque พร้อมแล้ว การแจ้งเตือนจะปรากฏเมื่อเชื่อมต่อดิสก์</string>
+    <string name="unplug_now">ถอดดิสก์ได้แล้ว</string>
+    <string name="eject_failed">นำดิสก์ออกไม่สำเร็จ ดูการแจ้งเตือน</string>
 </resources>

@@ -26,4 +26,6 @@
     <string name="waiting_hint">گیر کرده است؟ اگر هیچ کپی‌ای در جریان نیست، «%1$s» را لمس کنید.</string>
     <string name="force">اجبار</string>
     <string name="ready">Dodo Disque آماده است. اعلان آن هنگام اتصال دیسک نمایش داده می‌شود.</string>
+    <string name="unplug_now">اکنون می‌توانید دیسک را جدا کنید.</string>
+    <string name="eject_failed">دیسک خارج نشد. اعلان را ببینید.</string>
 </resources>

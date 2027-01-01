@@ -26,4 +26,6 @@
     <string name="waiting_hint">卡住了？如果没有正在进行的复制，请点按“%1$s”。</string>
     <string name="force">强制关闭</string>
     <string name="ready">Dodo Disque 已准备就绪。连接磁盘后会显示通知。</string>
+    <string name="unplug_now">现在可以拔出磁盘了。</string>
+    <string name="eject_failed">无法弹出磁盘。请查看通知。</string>
 </resources>

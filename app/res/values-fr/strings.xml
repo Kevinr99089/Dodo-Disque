@@ -26,4 +26,6 @@
     <string name="waiting_hint">Ça bloque ? Si aucune copie n’est en cours, appuyer sur « %1$s ».</string>
     <string name="force">Forcer</string>
     <string name="ready">Dodo Disque est prêt. Sa notification apparaîtra dès qu’un disque sera branché.</string>
+    <string name="unplug_now">Dodo ! Vous pouvez débrancher le disque.</string>
+    <string name="eject_failed">Le disque n’a pas pu être éjecté. Voir la notification.</string>
 </resources>

@@ -26,4 +26,6 @@
     <string name="waiting_hint">আটকে গেছে? কোনো কপি না চললে “%1$s” বোতামে ট্যাপ করুন।</string>
     <string name="force">জোর করে বন্ধ</string>
     <string name="ready">Dodo Disque প্রস্তুত। ডিস্ক লাগালে এর বিজ্ঞপ্তি দেখা যাবে।</string>
+    <string name="unplug_now">এখন ডিস্কটি খুলতে পারেন।</string>
+    <string name="eject_failed">ডিস্ক ইজেক্ট করা যায়নি। বিজ্ঞপ্তি দেখুন।</string>
 </resources>

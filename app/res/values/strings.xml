@@ -27,4 +27,6 @@
     <string name="waiting_hint">Stuck? If no copy is in progress, tap “%1$s”.</string>
     <string name="force">Force</string>
     <string name="ready">Dodo Disque is ready. Its notification will appear when a disk is plugged in.</string>
+    <string name="unplug_now">You can now unplug your disk.</string>
+    <string name="eject_failed">The disk could not be ejected. See the notification.</string>
 </resources>

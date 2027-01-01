@@ -26,4 +26,6 @@
     <string name="waiting_hint">هل توقف الأمر؟ إذا لم تكن هناك عملية نسخ جارية، فاضغط على «%1$s».</string>
     <string name="force">فرض الإيقاف</string>
     <string name="ready">Dodo Disque جاهز. سيظهر إشعاره عند توصيل قرص.</string>
+    <string name="unplug_now">يمكنك الآن فصل القرص.</string>
+    <string name="eject_failed">تعذّر إخراج القرص. راجع الإشعار.</string>
 </resources>

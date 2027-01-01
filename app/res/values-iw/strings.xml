@@ -26,4 +26,6 @@
     <string name="waiting_hint">זה נתקע? אם אין העתקה פעילה, יש להקיש על „%1$s”.</string>
     <string name="force">כפייה</string>
     <string name="ready">Dodo Disque מוכן. ההתראה תופיע כשיחובר כונן.</string>
+    <string name="unplug_now">אפשר לנתק את הכונן עכשיו.</string>
+    <string name="eject_failed">לא ניתן היה להוציא את הכונן. יש לעיין בהתראה.</string>
 </resources>

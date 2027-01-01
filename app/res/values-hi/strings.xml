@@ -26,4 +26,6 @@
     <string name="waiting_hint">अटक गया? अगर कोई कॉपी नहीं चल रही है, तो “%1$s” पर टैप करें।</string>
     <string name="force">ज़बरदस्ती बंद करें</string>
     <string name="ready">Dodo Disque तैयार है। डिस्क लगाने पर इसकी सूचना दिखाई देगी।</string>
+    <string name="unplug_now">अब आप डिस्क निकाल सकते हैं।</string>
+    <string name="eject_failed">डिस्क इजेक्ट नहीं हो सकी। सूचना देखें।</string>
 </resources>

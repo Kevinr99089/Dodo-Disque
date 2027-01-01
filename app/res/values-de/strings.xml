@@ -26,4 +26,6 @@
     <string name="waiting_hint">Geht es nicht weiter? Wenn kein Kopiervorgang läuft, auf „%1$s“ tippen.</string>
     <string name="force">Erzwingen</string>
     <string name="ready">Dodo Disque ist bereit. Die Benachrichtigung erscheint, sobald ein Laufwerk angeschlossen wird.</string>
+    <string name="unplug_now">Sie können Ihr Laufwerk jetzt abziehen.</string>
+    <string name="eject_failed">Das Laufwerk konnte nicht ausgeworfen werden. Siehe Benachrichtigung.</string>
 </resources>

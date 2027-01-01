@@ -26,4 +26,6 @@
     <string name="waiting_hint">S’ha encallat? Si no hi ha cap còpia en curs, toqueu «%1$s».</string>
     <string name="force">Força</string>
     <string name="ready">Dodo Disque està a punt. La notificació apareixerà quan es connecti un disc.</string>
+    <string name="unplug_now">Ja podeu desconnectar el disc.</string>
+    <string name="eject_failed">No s’ha pogut expulsar el disc. Consulteu la notificació.</string>
 </resources>

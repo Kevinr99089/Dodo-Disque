@@ -26,4 +26,6 @@
     <string name="waiting_hint">S-a blocat? Dacă nu este nicio copiere în curs, atingeți „%1$s”.</string>
     <string name="force">Forțează</string>
     <string name="ready">Dodo Disque este gata. Notificarea va apărea când este conectat un disc.</string>
+    <string name="unplug_now">Acum puteți deconecta discul.</string>
+    <string name="eject_failed">Discul nu a putut fi ejectat. Vedeți notificarea.</string>
 </resources>

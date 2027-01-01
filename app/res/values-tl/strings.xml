@@ -26,4 +26,6 @@
     <string name="waiting_hint">Hindi umuusad? Kung walang kinokopya, i-tap ang “%1$s”.</string>
     <string name="force">Pilitin</string>
     <string name="ready">Handa na ang Dodo Disque. Lalabas ang notification nito kapag may ikinabit na disk.</string>
+    <string name="unplug_now">Puwede mo nang bunutin ang disk.</string>
+    <string name="eject_failed">Hindi na-eject ang disk. Tingnan ang notification.</string>
 </resources>

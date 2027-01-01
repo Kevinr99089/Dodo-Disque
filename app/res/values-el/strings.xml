@@ -26,4 +26,6 @@
     <string name="waiting_hint">Κόλλησε; Αν δεν γίνεται αντιγραφή, πατήστε «%1$s».</string>
     <string name="force">Εξαναγκασμός</string>
     <string name="ready">Το Dodo Disque είναι έτοιμο. Η ειδοποίηση θα εμφανιστεί μόλις συνδεθεί ένας δίσκος.</string>
+    <string name="unplug_now">Μπορείτε πλέον να αποσυνδέσετε τον δίσκο.</string>
+    <string name="eject_failed">Δεν ήταν δυνατή η εξαγωγή του δίσκου. Δείτε την ειδοποίηση.</string>
 </resources>

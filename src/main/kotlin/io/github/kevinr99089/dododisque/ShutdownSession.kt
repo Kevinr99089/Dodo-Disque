@@ -49,6 +49,7 @@ object ShutdownSession {
         isMounted: () -> Boolean,
         savePendingFiles: (timeoutSeconds: Long) -> Boolean,
         onChange: () -> Unit,
+        onResult: (Progress) -> Unit,
     ) {
         val id = device.deviceId
         synchronized(this) {
@@ -65,19 +66,21 @@ object ShutdownSession {
                 if (value == null) progress.remove(id) else progress[id] = value
                 onChange()
             }
-            try {
+            val result = try {
                 if (waitForUnmount(manager, id, isMounted)) {
                     publish(Progress.Working(Step.FLUSHING))
                     val mounted = isMounted()
                     val saved = savePendingFiles(if (mounted) SAVE_MOUNTED_SECONDS else SAVE_UNMOUNTED_SECONDS)
                     if (mounted && !saved) throw IOException("Android is still writing files")
-                    publish(Progress.Finished(shutDown(manager, device) { publish(Progress.Working(it)) }))
+                    Progress.Finished(shutDown(manager, device) { publish(Progress.Working(it)) })
                 } else {
-                    publish(null)
+                    null
                 }
             } catch (e: Exception) {
-                publish(Progress.Failed(e.message ?: e.javaClass.simpleName, e is FlushException))
+                Progress.Failed(e.message ?: e.javaClass.simpleName, e is FlushException)
             }
+            publish(result)
+            if (result != null) onResult(result)
         }
     }
 

@@ -26,4 +26,6 @@
     <string name="waiting_hint">Macet? Jika tidak ada penyalinan yang berlangsung, ketuk “%1$s”.</string>
     <string name="force">Paksa</string>
     <string name="ready">Dodo Disque siap. Notifikasinya akan muncul saat disk dihubungkan.</string>
+    <string name="unplug_now">Sekarang Anda dapat mencabut disk.</string>
+    <string name="eject_failed">Disk tidak dapat dikeluarkan. Lihat notifikasi.</string>
 </resources>

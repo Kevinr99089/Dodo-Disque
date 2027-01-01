@@ -26,4 +26,6 @@
     <string name="waiting_hint">Loopt het vast? Tik op ‘%1$s’ als er niets wordt gekopieerd.</string>
     <string name="force">Forceren</string>
     <string name="ready">Dodo Disque is klaar. De melding verschijnt zodra een schijf wordt aangesloten.</string>
+    <string name="unplug_now">U kunt uw schijf nu loskoppelen.</string>
+    <string name="eject_failed">De schijf kon niet worden uitgeworpen. Zie de melding.</string>
 </resources>

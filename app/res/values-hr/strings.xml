@@ -26,4 +26,6 @@
     <string name="waiting_hint">Zapelo je? Ako kopiranje nije u tijeku, dodirnite „%1$s”.</string>
     <string name="force">Prisili</string>
     <string name="ready">Dodo Disque je spreman. Obavijest će se pojaviti kad se priključi disk.</string>
+    <string name="unplug_now">Sada možete isključiti disk.</string>
+    <string name="eject_failed">Disk nije izbačen. Pogledajte obavijest.</string>
 </resources>

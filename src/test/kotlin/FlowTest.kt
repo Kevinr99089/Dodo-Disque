@@ -238,4 +238,33 @@ class FlowTest {
         broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(91, 0)
         assertEquals("Raté", title(91)); assertTrue(note(91).extras.getCharSequence("android.bigText").toString().contains("another app"))
     }
+
+    private val toasts get() = shadowOf(app).shownToasts.size
+    private val lastToast get() = org.robolectric.shadows.ShadowToast.getTextOfLatestToast()
+
+    @Test fun toastSaysWhenTheDiskCanBeUnplugged() {
+        val d = device(101, 0x50); plugged["a"] = d; connect(d, FakeDisk())
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(101, 0)
+        assertEquals("En attente du démontage", title(101)); assertEquals(0, toasts)
+        press(101, 2); idle(); assertEquals(0, toasts)
+        press(101, 0); `when`(volume.state).thenReturn("unmounted"); idle(1500)
+        assertEquals("Il dort", title(101)); assertEquals("Dodo ! Vous pouvez débrancher le disque.", lastToast); assertEquals(1, toasts)
+        plugged.clear(); broadcast(UsbManager.ACTION_USB_DEVICE_DETACHED); assertEquals(1, toasts)
+    }
+
+    @Test fun toastWarnsWhenEjectionFails() {
+        `when`(volume.state).thenReturn("unmounted")
+        val d = device(102, 0x50); plugged["a"] = d
+        connect(d, FakeDisk { _, op -> if (op == 0x35) Triple(3, 0x0C, 0) else null })
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(102, 0); idle()
+        assertEquals("Raté", title(102)); assertEquals("Le disque n’a pas pu être éjecté. Voir la notification.", lastToast); assertEquals(1, toasts)
+    }
+
+    @Test fun toastAlsoCoversSticksThatRefuseToStop() {
+        `when`(volume.state).thenReturn("unmounted")
+        val d = device(103, 0x50); plugged["a"] = d
+        connect(d, FakeDisk { _, op -> if (op in listOf(0x35, 0x1B, 0x85)) Triple(5, 0x20, 0) else null })
+        broadcast(UsbManager.ACTION_USB_DEVICE_ATTACHED); press(103, 0); idle()
+        assertEquals("Cache vidé, moteur têtu", title(103)); assertEquals("Dodo ! Vous pouvez débrancher le disque.", lastToast)
+    }
 }

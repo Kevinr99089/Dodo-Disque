@@ -26,4 +26,6 @@
     <string name="waiting_hint">進まない場合は、コピー中でないことを確認して「%1$s」をタップしてください。</string>
     <string name="force">強制停止</string>
     <string name="ready">Dodo Disque の準備ができました。ディスクを接続すると通知が表示されます。</string>
+    <string name="unplug_now">ディスクを取り外せます。</string>
+    <string name="eject_failed">ディスクを取り出せませんでした。通知を確認してください。</string>
 </resources>

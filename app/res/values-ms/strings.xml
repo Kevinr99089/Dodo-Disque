@@ -26,4 +26,6 @@
     <string name="waiting_hint">Tersekat? Jika tiada penyalinan sedang berjalan, ketik “%1$s”.</string>
     <string name="force">Paksa</string>
     <string name="ready">Dodo Disque sudah sedia. Pemberitahuannya akan muncul apabila cakera disambungkan.</string>
+    <string name="unplug_now">Kini anda boleh mencabut cakera.</string>
+    <string name="eject_failed">Cakera tidak dapat dikeluarkan. Lihat pemberitahuan.</string>
 </resources>

@@ -26,4 +26,6 @@
     <string name="waiting_hint">Iestrēdzis? Ja nekas netiek kopēts, pieskarieties “%1$s”.</string>
     <string name="force">Piespiest</string>
     <string name="ready">Dodo Disque ir gatavs. Paziņojums parādīsies, kad tiks pievienots disks.</string>
+    <string name="unplug_now">Tagad varat atvienot disku.</string>
+    <string name="eject_failed">Disku neizdevās izņemt. Skatiet paziņojumu.</string>
 </resources>

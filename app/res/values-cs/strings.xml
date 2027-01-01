@@ -26,4 +26,6 @@
     <string name="waiting_hint">Nic se neděje? Pokud neprobíhá kopírování, klepněte na „%1$s“.</string>
     <string name="force">Vynutit</string>
     <string name="ready">Dodo Disque je připraven. Oznámení se zobrazí po připojení disku.</string>
+    <string name="unplug_now">Nyní můžete disk vytáhnout.</string>
+    <string name="eject_failed">Disk se nepodařilo vysunout. Podívejte se na oznámení.</string>
 </resources>

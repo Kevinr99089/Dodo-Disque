@@ -26,4 +26,6 @@
     <string name="waiting_hint">Eikö mitään tapahdu? Jos kopiointi ei ole käynnissä, napauta ”%1$s”.</string>
     <string name="force">Pakota</string>
     <string name="ready">Dodo Disque on valmis. Ilmoitus tulee näkyviin, kun levy liitetään.</string>
+    <string name="unplug_now">Voit nyt irrottaa levyn.</string>
+    <string name="eject_failed">Levyn poistaminen ei onnistunut. Katso ilmoitus.</string>
 </resources>

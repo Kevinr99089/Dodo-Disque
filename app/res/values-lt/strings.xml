@@ -26,4 +26,6 @@
     <string name="waiting_hint">Užstrigo? Jei niekas nekopijuojama, bakstelėkite „%1$s“.</string>
     <string name="force">Priverstinai</string>
     <string name="ready">„Dodo Disque“ paruošta. Pranešimas pasirodys prijungus diską.</string>
+    <string name="unplug_now">Dabar galite atjungti diską.</string>
+    <string name="eject_failed">Nepavyko išstumti disko. Žr. pranešimą.</string>
 </resources>

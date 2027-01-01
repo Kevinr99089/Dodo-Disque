@@ -26,4 +26,6 @@
     <string name="waiting_hint">Takıldı mı? Devam eden bir kopyalama yoksa “%1$s” düğmesine dokunun.</string>
     <string name="force">Zorla</string>
     <string name="ready">Dodo Disque hazır. Bir disk bağlandığında bildirimi görünecek.</string>
+    <string name="unplug_now">Artık diskinizi çıkarabilirsiniz.</string>
+    <string name="eject_failed">Disk çıkarılamadı. Bildirime bakın.</string>
 </resources>

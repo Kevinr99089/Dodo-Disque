@@ -26,4 +26,6 @@
     <string name="waiting_hint">Kas jäi kinni? Kui midagi ei kopeerita, puuduta „%1$s“.</string>
     <string name="force">Sunni</string>
     <string name="ready">Dodo Disque on valmis. Teavitus ilmub, kui ketas ühendatakse.</string>
+    <string name="unplug_now">Nüüd võid ketta lahti ühendada.</string>
+    <string name="eject_failed">Ketast ei õnnestunud väljutada. Vaata teavitust.</string>
 </resources>

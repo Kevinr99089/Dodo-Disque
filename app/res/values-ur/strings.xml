@@ -26,4 +26,6 @@
     <string name="waiting_hint">اٹک گیا؟ اگر کوئی کاپی جاری نہیں ہے تو “%1$s” پر تھپتھپائیں۔</string>
     <string name="force">زبردستی بند کریں</string>
     <string name="ready">Dodo Disque تیار ہے۔ ڈسک لگانے پر اس کی اطلاع ظاہر ہو گی۔</string>
+    <string name="unplug_now">اب آپ ڈسک نکال سکتے ہیں۔</string>
+    <string name="eject_failed">ڈسک ایجیکٹ نہیں ہو سکی۔ اطلاع دیکھیں۔</string>
 </resources>
